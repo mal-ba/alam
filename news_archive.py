@@ -23,6 +23,9 @@ MAX_REQUESTS = int(os.environ.get("MAX_REQUESTS", "1000") or 1000)
 MAX_MINUTES = float(os.environ.get("MAX_MINUTES", "300") or 300)
 SLEEP = float(os.environ.get("SLEEP", "1.0") or 1.0)
 SPLIT = max(1, min(16, int(os.environ.get("SPLIT", "8") or 8)))   # 한 달을 몇 조각으로 나눠 검색할지
+FULL = int(os.environ.get("FULL", "90") or 90)   # 한 번에 이만큼 넘게 나오면 (구글 상한 100개) 기간을 반으로 쪼개 다시 검색
+ROUND = 2   # 받는 방식이 바뀌면 올려요: 진행 기록의 round 가 이보다 작으면 처음부터 다시 받아요 (같은 기사는 안 겹쳐요)
+MAX_YEAR = int(os.environ.get("MAX_YEAR", "0") or 0)   # 이 연도까지만 (0 이면 지난달까지)
 
 
 def periods(only_year=None):
@@ -39,6 +42,8 @@ def periods(only_year=None):
             break
         if only_year is not None and y != only_year:
             continue
+        if MAX_YEAR and y > MAX_YEAR:
+            continue
         ny, nm = (y + 1, 1) if m == 12 else (y, m + 1)
         last = (date(ny, nm, 1) - date(y, m, 1)).days
         starts = [1 + i * last // SPLIT for i in range(SPLIT)]
@@ -50,7 +55,8 @@ def periods(only_year=None):
 
 def run_category(key, q, only_year, deadline, budget):
     path = PROGRESS_DIR / f"{key}.json"
-    done = {p for p in news.read_json(path, {}).get("done", []) if "/" in p}   # 예전 반달 이름("2008-05a")은 버리고 새로 받기
+    prog = news.read_json(path, {})
+    done = set(prog.get("done", [])) if prog.get("round", 1) >= ROUND else set()   # 예전 방식으로 받은 기록은 버리고 새로 받기
     todo = [p for p in periods(only_year) if p[0] not in done]
     print(f"[{key}] 남은 기간 {len(todo)}개")
     reqs, fails, total = 0, 0, 0
@@ -58,11 +64,12 @@ def run_category(key, q, only_year, deadline, budget):
     for pid, a, b in todo:
         if reqs >= budget or time.time() > deadline:
             break
-        reqs += 1
         try:
-            items = news.parse(news.fetch(news.search_url(f"{q} after:{a} before:{b}"), tries=2))
+            n, used = fetch_window(key, q, a, b)
+            reqs += used
             fails = 0
         except Exception as e:
+            reqs += 1
             fails += 1
             print(f"[{key}] {pid}: 못 받음 ({type(e).__name__})", file=sys.stderr)
             if fails >= 6:          # 계속 막히면 이번엔 그만 (다음 실행에서 이어서)
@@ -70,23 +77,37 @@ def run_category(key, q, only_year, deadline, budget):
                 break
             time.sleep(20 * fails)
             continue
-        inside = [x for x in items if a <= x["time"][:10] < b]
-        n = news.add_to_archive(key, inside or items)
         total += n
         done.add(pid)
         year_new[pid[:4]] = year_new.get(pid[:4], 0) + n
         if pid.startswith(pid[:4] + "-01/") and pid.endswith("-1"):   # 한 해를 다 받으면 한 줄
             print(f"[{key}] {pid[:4]}년: 새 기사 {year_new[pid[:4]]}개")
-        if reqs % 40 == 0:   # 중간에 멈춰도 받은 데까지는 남게
+        if len(done) % 20 == 0:   # 중간에 멈춰도 받은 데까지는 남게
             save(path, done, todo)
-        time.sleep(SLEEP)
     save(path, done, todo)
     return total, reqs
 
 
+def fetch_window(key, q, a, b):
+    """a ~ b(안 포함) 기간 기사를 받아 보관함에 넣어요. 구글 상한(100개)에 닿으면 반으로 쪼개 다시 받아요.
+    (새 기사 수, 검색 횟수) 를 돌려줘요."""
+    items = news.parse(news.fetch(news.search_url(f"{q} after:{a} before:{b}"), tries=2))
+    time.sleep(SLEEP)
+    inside = [x for x in items if a <= x["time"][:10] < b]
+    n, used = news.add_to_archive(key, inside or items), 1
+    da, db = date.fromisoformat(a), date.fromisoformat(b)
+    if len(items) >= FULL and (db - da).days >= 2:
+        mid = (da + (db - da) / 2).isoformat()
+        for x, y in ((a, mid), (mid, b)):
+            n2, u2 = fetch_window(key, q, x, y)
+            n, used = n + n2, used + u2
+    return n, used
+
+
 def save(path, done, todo):
     remain = sum(1 for p in todo if p[0] not in done)
-    news.write_json(path, {"updated": news.iso(news.now_kst()), "remaining": remain, "done": sorted(done)}, indent=0)
+    news.write_json(path, {"updated": news.iso(news.now_kst()), "round": ROUND, "remaining": remain,
+                           "done": sorted(done)}, indent=0)
 
 
 def main():
