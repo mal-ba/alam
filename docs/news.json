@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-19T06:13+09:00",
+ "updated": "2026-12-19T06:17+09:00",
  "notice_hours": 3,
  "categories": [
   {
    "key": "stock",
    "name": "📈 주식",
    "items": [
+    {
+     "title": "[뉴욕증시-1보] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
+     "source": "연합인포맥스",
+     "time": "2026-12-19T06:06+09:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBITmNhaE1mcy04TmE5Zm80UzFEelR1amNJTkR0Z3F3Y1o2RzdfcURZSVY2VWEtSzlVWExWS3UzR1R0Vi02cGVOdm91NXhHN2ZDU0xmbEx3ZGp4TkdSVXEzcENzdHh2S1h2aldzT2M4QVE",
+     "added": "2026-12-19T06:17+09:00"
+    },
     {
      "title": "코스피 빠질 때 혼자 527% 폭등…안랩에 무슨 일이",
      "source": "중앙일보",
@@ -96,6 +103,13 @@
      "time": "2026-12-19T01:33+09:00",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yMzh0c1ZENkRJcmhuNHQtRU5wbTUxd1lLV2pJUldVNXpONmlEempWd01YWXdZRGZGYVc1SzRZbWJTZWJHc0k3X1A5WmtwRDdiRVR4SlNEWWtIQQ",
      "added": "2026-12-19T03:17+09:00"
+    },
+    {
+     "title": "코스피 23% 폭락할 때 수익률 243% 대박…대학생 투자왕 비결은[부꾸미]",
+     "source": "머니투데이",
+     "time": "2026-12-19T01:21+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBadFZBYkpIQ3hha094OUliLW00VEFKd1JBclRzQk04Smp1WUU0eFlTNW1rNUNyMmtUTC12NmFVQV9uUFhPaHpBZ0dsVmgxSi0wY1BmcTJLc1R1dFdPeldKekFBRENQYlFL0gFuQVVfeXFMUHRHODgwU3kwQXpUOEY0Z1o5Y1oxOVJ1Y2lscWZjTWpBSWRGSVZ4TkZDdGpkUE84dEltYTNUVVh5dGZEVno4RXdRS0NZWjlpZ2plamlGb285ZHpVVV8wTWNsRGo1ZUdrSDlIaXJldmc",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "[글로벌 특징주] BofA 하트넷 \"증시 과매도… 역발상 매수 신호 켜졌다\"",
@@ -831,20 +845,6 @@
      "time": "2026-12-18T11:35+09:00",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16UjVzY2J6X2FqZG9ucXczdllxXzFqV2FncWV5OFdsUi1GblRZNXJ6amdxeHJ3ZXpVMnFEcG5JcmlyZUZDSlYzUTFEdTRzTTJGMTJmQ2Jqblh3dEFVRGt2VVFDV2R1ZmE2MXpFX21UZUFnVHpE",
      "added": "2026-12-18T12:17+09:00"
-    },
-    {
-     "title": "日 증시, 美 증시 급등에 힘입어 1%대 상승…닛케이, 6만선 회복",
-     "source": "연합인포맥스",
-     "time": "2026-12-18T11:34+09:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RVHg3Z2p5eUpQU2JTMmRLUkotVEFzVGFRdTU1YkczdUFDMmI0Z0lhMURMZnYwWjlKdjBZQmdOWkFpczgyTTEyVVBSQWtCSGpzQmdSNGR0d0pqRG5vTXdYMWlhU2hsaF9DRUFELTlHclc",
-     "added": "2026-12-18T12:17+09:00"
-    },
-    {
-     "title": "비앤비코리아, 역대 최대 실적에 IPO 본격화…코스닥 상장예심 승인",
-     "source": "한국경제",
-     "time": "2026-12-18T11:28+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmNy1DUzlCNHp4OHVqSmNFYk1oNXNXYUJCLVIyRU9zbDlrSGYxMW03ejFLUTkwUzRSVVRIMWpjbG84OEc0UVAtSVF6SW5XaEZ4Y2UtbXF3MjhhZw",
-     "added": "2026-12-18T12:17+09:00"
     }
    ]
   },
@@ -858,6 +858,13 @@
      "time": "2026-12-19T05:09+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYmlSU0c1dG40OHZYN0pLRzRkQnJ3NzZFMzhxY2F0WmRiOWxjQThocGZlZll5c2FZUU5CWHpycUozaGpacVhGUGNVRTgtb3ZqQzdQUElKX3pndk5FNGtlYkdFUVBHTXM",
      "added": "2026-12-19T06:13+09:00"
+    },
+    {
+     "title": "14억대 성동구 집 세금 주는데 9억대 용산구 집 34만원 더…보유세 역설",
+     "source": "머니투데이",
+     "time": "2026-12-19T04:27+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83OXR0c0I0VnNzd0t2U2FLd3Y5bWRld3lERmtSY0xXaDFtUGtJeFFsS3JBZ1hEczFaRmZTak1iaHlja3c0VF90c1U2ejFzYW5JRzgxODA0SVlGODZ2X1NhelBUY1ltekxyZEHSAW9BVV95cUxQOEU1cUl2OHN3Vnp4ckxIVVJDeU1PQnVEdWVsRlhpckFpWXF5bnQ4S3N1MThJaHpVdm5kRUV3aFdSNVZlVHc1bkNfeFlrWWJpZ3ZIUUR4UFJHWlk0cUJYMFI0Wld6WFdBSUgydGIwWmc",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "방미 통상본부장 “미국과 비관세장벽 합의이행 논의”",
@@ -1264,6 +1271,13 @@
      "time": "2026-12-18T13:34+09:00",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0lSREVaUXQtbkw3VEFyMlN1ajYwdl8zSTBTTnY0dXI1ZF9DMDV6OWJNVG9QM294M2M2a3RBanVPdEUzbjg1SjBWZkViSnVyRU1ZY0ZmdUlrRkpFYVdnZWZxSW9FdG1COGhva1loQlJGZDlFQjVubklMOTU5Nkd1Y1piVQ",
      "added": "2026-12-18T18:17+09:00"
+    },
+    {
+     "title": "삼성전자, 올해 D램 시장 1위 탈환 전망…SK하이닉스와 10%p 격차",
+     "source": "연합인포맥스",
+     "time": "2026-12-18T13:34+09:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQnlQX1VlMEM1YmNVc0NKamo5ODk1NjMzWjFLRXVxZ20tVjRYTktYODVBZ2R2MWRFRWd5Snc0d1RFaWVpMEthQTlzM0EtWkk5N2tGcU5TM0lnRnN6NHRRZ0RDWi0zaHBBSm5WR1ZsRFc",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "고사리·도라지 빠지고 챗GPT·마라탕 추가‥소비자물가지수 개편",
@@ -1677,20 +1691,6 @@
      "time": "2026-12-18T07:01+09:00",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdkZlbHVuaVhRUzZTSVoyVEhtT3BMcWZKYU1LM2twLWtqX29ZTEF6Q2c0WEF6aUh6eWQxT21EQlpuLW9nNUQwSF9OQm1xOVFJdHh6Qlp5Vi1hXzF3V3ZsMEgyS1NfZzVzX1BpZFhkYkJ6U1d1T3hRVGJha2ItYjBsU1dGTQ",
      "added": "2026-12-18T09:17+09:00"
-    },
-    {
-     "title": "러트닉 \"앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려\"",
-     "source": "한국경제",
-     "time": "2026-12-18T06:49+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EaFRNd3pZRXkyaGdicHVyTW5YZ3lscjdVMmdKUTBpa2tGTFpYTERGdGRVT3VFcGgwd0hROXJJZTV2a1pvM21EOEdCb3FsX0JXN0NnVF9yMmVLZw",
-     "added": "2026-12-18T12:17+09:00"
-    },
-    {
-     "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
-     "source": "연합인포맥스",
-     "time": "2026-12-18T06:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY",
-     "added": "2026-12-18T18:17+09:00"
     }
    ]
   },
@@ -2448,6 +2448,13 @@
      "added": "2026-12-17T21:17+09:00"
     },
     {
+     "title": "美공화 루비오 27%, 밴스 22%... 민주선 두자릿수 지지율 0명",
+     "source": "조선일보",
+     "time": "2026-12-17T16:35+09:00",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEp6SERIRnlzbzRmZi05NzFPZ2FVTE4tSFdyd18wMWllUTU4Nkl5QVc0cl8zWlc3cFdTYVVuMWRjY3JiUGlPcGhNZ2RXYm9HSVN2Si1xM0JtUzJ5dnZFTnhLNWVYcy1CMWxCZDYyX2M4N1lMN0FBS1hIT3JHN3dWbmo3QkZvTjJBU1ZtWUhuLXZaWnZjakoxREY3NGRIQQ",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "’56세 나이 차’ 호주 부부 둘째 계획에…“아이에게 잔인“ 논쟁",
      "source": "연합뉴스TV",
      "time": "2026-12-17T16:30+09:00",
@@ -2530,13 +2537,6 @@
      "time": "2026-12-17T12:53+09:00",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcFRjdk9HWXRpNUZuMnMyU0RHcW1aNXA2dnNVR3E0aFp5a2FZajBvMnVpTDFyQWo1RzZRWTNNeDlkQjVSTzNydWlQa0lWR29BSkFnV1FVdWJyZ1BXQ2fSAWNBVV95cUxQYnB5dXF2QVRUSVJGRDNTWGFOUVQ4b0haUzMwUlAyQXhKcWhscEl1RzhIYkJwSkI0am1PYjcxaGdGMWRCZ1J4LUpUQ1NMVHdieVpNbUJ3cFAtdzgtbjAxTXd4cGc",
      "added": "2026-12-17T15:11+09:00"
-    },
-    {
-     "title": "G20 환영 만찬사에서 나온 트럼프의 ‘킬러(killer)’ 발언, 왜?",
-     "source": "조선일보",
-     "time": "2026-12-17T12:35+09:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlQ2R2ZTWVQ1R19kX0VfbzBNMjVLNlBGcWJSWmVXMEM2emZpMFo0ZS1mZS1iQm1Hc3k1amxMUVlvZVdvUnNmMGFUQWEwc2pVYXo3b2lmUC1pckdlZnljZHN6V3haZUpOZE8xa0ZnNjI0bmZaUk9JVkRFRUdmclVkT0NMOVdDbk5zWi0tRm5KazBEWHlQT0xXNExHRTNJdw",
-     "added": "2026-12-18T00:17+09:00"
     }
    ]
   },
@@ -2748,6 +2748,20 @@
      "added": "2026-12-19T00:17+09:00"
     },
     {
+     "title": "서울대 로스쿨도 '대법원장 탄핵 규탄'‥\"법학도로서 반대\"",
+     "source": "MBC 뉴스",
+     "time": "2026-12-18T16:25+09:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMC1xeWNzRHZySC1CVHpjTDhFV194MGt4UThUV2JULWVsdXB1UDhRdXc1cWVoWjVqdnhXXzYwb2l4R09OTWNtU3pLSDBadmZnYVVhRzR1dHV4Z2Y1UjUxX2FTSktzZVN0SnlnN1ZkSUhudjFGUXVESdIBeEFVX3lxTE5pUmZoQVZPZW04MDdtZXViWks3bEhKaTJLbTFMTXJKNWt6Y083eWRxdnI1ZzFRcTFxaW03NlNNX2FqNGVSQmxWZ2lqMkZENmt4ajVqdW5lR213X1FVdVNDX1ZkLXk1YkRCVjJYczhaU2pMRU5jR0E4Tg",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "김민석 직격한 박지원 “예산 자랑하러 왔어요? 난관 극복 메시지도 없이”",
+     "source": "한겨레",
+     "time": "2026-12-18T16:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15dDFFZGlXaHNhYUJxdkt5M3pmODNEdFV2ODdhMXZkQzFZVFlrTEM4UWxZMFZ6Tkg5UzNJRlZBQjJKT2FZMXFYLVFTeE9DcWZ1dzJOSFlQNmsxeEVVRi12dVd0d0FXbHphZDRmWU5uemhxVnR0",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "“계속 약 먹이려 해서”…80대 노모 때려 숨지게 한 50대 구속 송치",
      "source": "동아일보",
      "time": "2026-12-18T15:55+09:00",
@@ -2839,6 +2853,20 @@
      "added": "2026-12-18T21:17+09:00"
     },
     {
+     "title": "한 총리 \"자살 사망자 12개월째 감소…지역 예방 사례 확산\"",
+     "source": "연합뉴스TV",
+     "time": "2026-12-18T14:57+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpVTN6cFlVMjJ0Smh1emFkUVJhaWVFRGVIU3hETGh4ekxQYWxKV3NaNjJ1ZGxtWm5QXzJWcEdfQTZqT2loRGEtZC1XQzNpbzNUaGtfUzRxM2V0T2pVeFBoN1pXMkU4dVk",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "한밤중 산후조리원 침입해 잠든 산모들 추행…30대 입건",
+     "source": "조선일보",
+     "time": "2026-12-18T14:53+09:00",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVFfUkhCckwtcmRzSUpyYnBMUWExTzlkcWZMbkItRUZlSTkzQjZUR0VMcUtHYmh1TXdISFZ5WGtUb2s1cHVaZTlMVkVhZUU1T1NMUm9NeHdFOVlnZ2tMTndPWlBMOVVpSWtvVm0wVWkzb1RTQl9tZXRpaGtfZ3dlMGpPM0c0Zw",
+     "added": "2026-12-18T18:17+09:00"
+    },
+    {
      "title": "폭설·강풍에도 평창 선자령서 산행하던 등산객, 130ｍ 굴러떨어져···신고 8시간 만에 ‘극적 구조’",
      "source": "경향신문",
      "time": "2026-12-18T14:51+09:00",
@@ -2858,13 +2886,6 @@
      "time": "2026-12-18T14:48+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03N1NvNU0ycUhHY0ZraVQ5dU5pYnJhRnRSTmJvUFhmZjVXdi0tblhPclp1b01Bb1NTcGtySGJqZmNMMlVDc2VyTVhlZTdpSHdlMWxyTHFjR1R6MDR6TkhKZHIwclRlUQ",
      "added": "2026-12-18T15:17+09:00"
-    },
-    {
-     "title": "한밤중 산후조리원 침입해 잠든 산모들 추행…30대 입건",
-     "source": "조선일보",
-     "time": "2026-12-18T14:47+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVFfUkhCckwtcmRzSUpyYnBMUWExTzlkcWZMbkItRUZlSTkzQjZUR0VMcUtHYmh1TXdISFZ5WGtUb2s1cHVaZTlMVkVhZUU1T1NMUm9NeHdFOVlnZ2tMTndPWlBMOVVpSWtvVm0wVWkzb1RTQl9tZXRpaGtfZ3dlMGpPM0c0Zw",
-     "added": "2026-12-18T18:17+09:00"
     },
     {
      "title": "북극항로 컨트롤타워 첫 가동…내년 상업화 검증 본격화",
@@ -3362,27 +3383,6 @@
      "time": "2026-12-18T07:26+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WOGpmYlM0WDV0REdZSHlfUXJMaDZJR1piaXhUdk81bXFYX1BIT0pFbVVyOEFLUEhWQ25aaHF6NDZ2SFAtNzVPOG5TU0VISXpPWEZYNVJpYi1LNlXSAWBBVV95cUxPWm9IOEh0VDZqVlJNTTg2WTZvMVplZ2RrYnA0cVNnbWNfUW15Z1lFZGc0ay1CLU9nQ1dzcThrdThaY1VNc3JreFU2dUMtY2VWcGxUcGZWLUJsVExPMkVqa3I",
      "added": "2026-12-18T09:17+09:00"
-    },
-    {
-     "title": "\"아빠 저 도와주세요\"…전청조, 父 사기 수익금 10억 받았나",
-     "source": "한국경제",
-     "time": "2026-12-18T07:25+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56cFEwbEJxOWdxYWl6MG11Y2Rnbk5uYmJDNWFFR0xUSk1ocUhlQ0tvQVBwOHVTNy1zRjJDaFRiU0VTMVBQanBzaXRZSWZSbzlyNElQczJlSXdrQQ",
-     "added": "2026-12-18T18:17+09:00"
-    },
-    {
-     "title": "‘어머니가 부탁해서’ 주소 무단 조회후 찾아간 경찰관",
-     "source": "문화일보",
-     "time": "2026-12-18T06:53+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIVkRuLU5OQ0FoU3RQNm9FSVl6eUhpTjI2RjJLbFF3RnJkdXMwN3ozR0NYa1N5Q1ZmTUlubmFqMDBMdC1TY3BrbnBHU0YzNENs",
-     "added": "2026-12-18T15:17+09:00"
-    },
-    {
-     "title": "2200명 모인 고대 학생총회…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
-     "source": "동아일보",
-     "time": "2026-12-18T06:35+09:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcHdsY24wd3JiOTRWZUFLLTgxcUJGRms1QjI4S2xFd3NvMXhjZ1gzXzU0RThSSWh2dVFHenUzeWtkbU1CQl9WUU8tSHkzSWRpTFljNWJ6YUYzdWg5bUtkWllLVWNFVTZPT1RBQkNsZVplRi1VTXc40gFmQVVfeXFMTmRwQXAwMEJTdU9ZTHRlVHlqSmRTelVwMDhvMzFKMTd1d2RPYWNtS0drTEU5NEMxemZabmZ2eUtkeGJZLTZtc2ZjMmNhZzAwb1hZMW5ieVJjb0NvdWk3aEJUa0hSVlp3",
-     "added": "2026-12-18T18:17+09:00"
     }
    ]
   },
@@ -3390,6 +3390,41 @@
    "key": "diplomacy",
    "name": "🤝 외교",
    "items": [
+    {
+     "title": "Remarks at a UN Security Council Meeting on the Situation in the Middle East",
+     "source": "United States Mission to the United Nations (.gov)",
+     "time": "2026-12-19T06:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMjdQRk85aWVKNlUtRmNEeFdkZnBKZERGOHZfdy02M0ExbzFqTXJUTTdqRUthT3FnQktwM1BkVU5wa2hVMFNrTnlOR05iZWlJaGtDcFRidVJidVhoZ0JrUjZLdnBYbDJET29IY2VwdGFaazBaeklFYXJWN010TWZPOEp3Zk9YcVZBSW9OeXFUUXBfNXROUS1LdWtRYW9jWDhIRWxaUEJxM1doZw",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "[속보] 李대통령, 마러라고 도착...한미 정상회담 시작",
+     "source": "데일리안",
+     "time": "2026-12-19T06:15+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbm9oc1J1UTRBR0ZNRy1oUk9LNVJHQmJyVGw5M01oNk5DYVN4MVFhV3NoTmcxdGo5NjdxbktCSUZNNUl5VHBEeXZMVU5SLThhZTI4dk13elVOWm9hMUNGN0NBOGZwS1B2OHI2NTJlNzZuVkZQV1lESzFZaWtlRXNCQm1YSEZMczh5Z3pMVWZ6ak9aN0F4UmdIZ2t5V2dBWVNEa0Q4c2Nod3pGQ1J0RUF3YWx1c2JCMm9KeVAtT0dvcE5qeXZVZmRCdjJjY29aMTFHc29IdGRPTFFISm91TmxuRTZvOE5vY2tjWUxHMnhRXzNodVlDWExlbUZTTER0alVSTDF3S1l0WkpvNGUyZ0I3dkY0OExzTlNzdzdVRDFVX09QWVE",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "[속보]李대통령, 마러라고 회담장 도착…트럼프와 한미 정상회담",
+     "source": "파이낸셜뉴스",
+     "time": "2026-12-19T06:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GVlZJQVhMZHRwZHBKSVh5OWktUjNwbVB6VmN4SG5QTUJZWGVCR1h3cm4zUFczaXpJd3U2NmYyTlN0VVk1ZjZhZVR1bUc1SEN5b0ZEdU9GWk9UZw",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "[속보]이재명 대통령, 마러라고 회담장 도착…곧 한미 정상회담",
+     "source": "아시아경제",
+     "time": "2026-12-19T06:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZVXdFVUhGUFFjUWtWZDl0QnJiNWQtbkpaSnMwWkxfN1RpcHdrazNydVg1Z01obHZFdmM2el9zTzEtZ1hsZzlTaFU4RGN1MW5TQ0tZUHNmYk5yRWozdmZmbw",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "[속보]李대통령, 한미 정상회담 열리는 美마러라고 도착",
+     "source": "파이낸셜뉴스",
+     "time": "2026-12-19T06:11+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZXZULVc1WUtQT0FUSE05d2JydXZRTFRxcDVQRE1DcUdvRXdvbWlBNldBVHhXZmszczhxUUJ0WkRQVWxBY3JBakNyMkNYZmlzRVFUc18zNXp2dw",
+     "added": "2026-12-19T06:17+09:00"
+    },
     {
      "title": "UN Security Council renews mandate of peacekeeping mission in DR Congo for another year",
      "source": "Anadolu Ajansı",
@@ -3571,6 +3606,13 @@
      "time": "2026-12-19T04:22+09:00",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdHJuSHJvUDVNMGJxZldnRFpNSGxCZEc1YVBvckpsZTNjR2daaF9Wc2FfYXE5SEtLLVRiN0tjNGhaYjNoVTctZWVXUloxSU80NHJMRmdUVGM1QWM1Tm5BQ1RXSVNVX3F6TEZIY3RLaVpsdXY1NjVUb3g3OU1JQXU2eF9LbUVxNDVLQXRMU1dDdUFCRjJwS1hzVXlyb1ctbEU5bGJIQUhOYncwN3pBbURQUkw2VkM5WEhFU0tv",
      "added": "2026-12-19T06:13+09:00"
+    },
+    {
+     "title": "Lebanese president, premier welcome UN Security Council resolution on UNIFIL withdrawal",
+     "source": "Anadolu Ajansı",
+     "time": "2026-12-19T04:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0ZmMkdDdlVyZmFFUE03YkZva2ZYNzBpTXptSlpSMlhBd2Q0RHJRY1UyVGhrMzF1a1VCTnZQNjZaU3Judmc4c01hNnB2WmYwZlBGZHFlbUQ5MTdtY3BWMHVIaGx0YVprZWFiUG1vbG5RenBvUlFkM0l0YXE0Z0Y4Y0tFdi1JaWVWTUdMSTRGOVF3N0lxTkw1elNmT3l2N1RwMkl5RHRNUXZVcC13bVhJb29LdDVCNnRPU3BFbi1iMFdVYWM",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "How John Summit Became One of the Few Artists in History to Play Two Or More Nights at the L.A. Memorial Coliseum",
@@ -4187,48 +4229,6 @@
      "time": "2026-12-18T20:51+09:00",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85R2M1SHczQzZwdGNYc1EtZGVlM01UUzBKdkRkQWlKSUF0YklaYnVzakNGeFpyTmFTOTNxTXlUdU5GOVQtN0hqNGFNVFZlZ25sS3BlUlRhaVpvUQ",
      "added": "2026-12-18T21:17+09:00"
-    },
-    {
-     "title": "이재명 대통령, 한미 정상회담에 “한반도 긴장 완화·평화 정착 방안 모색하겠다”",
-     "source": "시사뉴스",
-     "time": "2026-12-18T20:48+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DVWkxYl84R1NsUnM0a3ZaNEJPZENxYkc0cDk2TEJWMHk5TmtEZTh2ZFVzZDYzdW9ia0hSTDNJaEVjU256WDZHVmxCV2xZaUhJMDdiS2l6Z1A3OUkyU0JiY2JvWQ",
-     "added": "2026-12-18T21:17+09:00"
-    },
-    {
-     "title": "Debate: Former Biden Chief of Staff and Republican clash over G20 Summit | GNT",
-     "source": "Al Arabiya English",
-     "time": "2026-12-18T20:46+09:00",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdzFfSHBrTWNLd3BlSUdTNkxnaHAwYnRsZGE1TXFfNWZzOUxKRlB0TnVBX0dfbi1QWk9NR25hcjJkdnpKQnU4azBMUmRhYXRoYlFDT0MtZDd6MHlGd3FlTWZZTjBnUTFiWjZwZ2p2Ry04YU44YnBDc09UN1gwNlF5Tmpwd1lYcnotaFVOX1VsV3BPYjVUbmZRUzlWckkzVTRQcGNHRzBqcGpDVE9NdFVTOUR1ZnM3bzVPWGdVRHM5QXNTX0p1WVhHY3hBQ1NkNE4t0gHWAUFVX3lxTFBhTnZ0WmRWaDRoaGpGV0dHNUNGRnRkUGNQWGkzNUhTTms0WFpfSU9BUnFhRU9MRjdDRzBMTnBuSDhqYzBYc0FlSTZCcEVEN0JXNXF2aW90blZTWmhoMTJPcU9ZZUdNbThMUXpYVzh2akJzZjlGdmMzRXRfYmtDTGpHSUpiNW9PZy1jZzFYaU5ub3pIU3BVM25PdlZzaG8ybG5tblB2LVZGWW1FX2tOSThLX3ptTmE4dk4wZ1JDMk1qRUpHZjdmak9PaEVZV3FMakdSQVRhcGc",
-     "added": "2026-12-18T21:17+09:00"
-    },
-    {
-     "title": "US diplomatic facilities in Iraq sustained $157m in damages during Iran war: Report",
-     "source": "The New Region",
-     "time": "2026-12-18T20:38+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZZHB4SWFlLVQ2YnBJZ1dZOHhmNGR5NExjUGVjc2J1WHNId0g3OEl3MnFSUURJMnFqRU9RWE9IeXc3dHlza09YTmFLRQ",
-     "added": "2026-12-18T21:17+09:00"
-    },
-    {
-     "title": "한·페루 방산 협력 강화…내일 4번째 한미 정상회담",
-     "source": "OBS경인TV",
-     "time": "2026-12-18T20:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xMGhLU21NYm9UdlBoSWRTX1ZQelBISVVTM0VmUzVNTWhKSXRyNE5LUUNWTWF0dnA1My0wRGhpNUhpV0xya1lxaUtRTFp2dUNpZVN2Y180QW1lcEpFVldRaFppazFrZkFYRzVaRXd3",
-     "added": "2026-12-18T21:17+09:00"
-    },
-    {
-     "title": "군함 제때 못 만드는 미국…한국 핵잠 협상에 기회 될까 [밀리터리+]",
-     "source": "나우뉴스",
-     "time": "2026-12-18T20:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yQUl1RnhrazlyM2ZMb3M4V3czQ0U4YUxqSHUyTlB3cmNtS2Q2YW1MRzM5MHVTUXhseHRuc0RuNXRVWGIycThmSHVvTDZVZnZMX3ljOTV4M1hXdHpsY2xLRmU1c0cxYnRzckJmdmFQa3E",
-     "added": "2026-12-19T00:17+09:00"
-    },
-    {
-     "title": "페루서 '잠수함 세일즈' 외교‥내일 아침 한미 정상회담",
-     "source": "MBC 뉴스",
-     "time": "2026-12-18T20:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SUGUybEJEaGRxVDUwc1BrR0pPTV9WdVRvYW9RWW50bTB1RlZQYW1iYzhweUZ2ckJuNER1YTlpUzh3WEFvSmN3MjlqVU04V05QNFhSU1owX1BwZEF3eVplZWxzU0o1aWVuUThaZUJhZHgtVmZ1QlBwbFZn0gF6QVVfeXFMT1BpY0RWQjhXUnYtdnl5d29QR3dXVk1JN1Q4Sm1Val8tbEFBa2NHd0hZSjliWmdwcEVVcjRTc0ZxclRxaHJBT1hFZjIzVUcyT1VPTkhDb3ExMzduRXZza2pzOTZpUDNTTUQ4MjU3MHdPTjRVUXJFZGxZM1E",
-     "added": "2026-12-18T21:17+09:00"
     }
    ]
   },
@@ -4236,6 +4236,13 @@
    "key": "worldpol",
    "name": "🗳️ 세계 정치",
    "items": [
+    {
+     "title": "연세대도 '대법원장 탄핵' 관련 학생총회 소집",
+     "source": "KBC광주방송",
+     "time": "2026-12-19T06:11+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12X2FnZ2V2VnlDdWhHTGFTU1kyaks4R1NrbVFGVnA1aDFaVUptTmJqeXRoYTQ0RWlUVnRMUG1ONUN4VzR5QU5nV3ZFUmt3RDloU05qaXVZRFlrNkhxOTJXdQ",
+     "added": "2026-12-19T06:17+09:00"
+    },
     {
      "title": "Congress planned to be on holiday break. It’s to-do list isn’t done.",
      "source": "The Washington Post",
@@ -4277,6 +4284,13 @@
      "time": "2026-12-19T06:00+09:00",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxbkJESnptUGpTT1NrVW10OC1VNkd4cVE0NDBvLV92SXB0X2MxMWdlZWxGYU02Y21FNG5lcENhMmtxWWhEMDFrX1kwMEVtTVRvZUR2RTVn",
      "added": "2026-12-19T06:13+09:00"
+    },
+    {
+     "title": "曺탄핵 현실화에 다시 모이는 판사들…입장수위·사직규모 촉각",
+     "source": "연합뉴스",
+     "time": "2026-12-19T06:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LdDh5YVpRVGRDN1Q5T3JheVNCRzJHVkNTSjN0M1VwS3R1YnVJaWU0a1hqMmtzem95aXlmQ2FQZDZJUkdjME5pbHVKZU90MVJrMWgwYXA2R2xJTVXSAWBBVV95cUxNV2J6YkNkVTdkRjYxWk1qM21pOV83SGxweU5CbW9Kc2xaZEFjQmE3ME1jY29DNXljandkcmxoYl9DdUxGZ2ZEZTRWa2EzV3I2Y2NvNlRRa3l6eTVzTW5lZkU",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "The UK wants to abolish the House of Lords after 700 years. Here’s what that means",
@@ -4396,6 +4410,13 @@
      "time": "2026-12-19T05:11+09:00",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVGtKXzdPYlpVSEp4VFdqUFdrTjc5eTVZb2ZTMExLN1Z5UlFKa0MxT2N6eDVpR2o0RF9RWGQ2ZmhDcmFCc1dVQXhmcVhvNTRYMVNIX3pMcFV1X2FUb0dPZmp0OXhFLWZ5bHJVOGRrSWNoY3pKbzUzNTZ2ZUZBc0hNZHUtNk8zdDFzMFRHLTg0UldPejQ2dDR3U1VKNGRGT2YtUnlORTc1MjZMQTNrUFk2VFpibXBLTWV2MFNrQ0RfdGRZVXY5Nmc",
      "added": "2026-12-19T06:13+09:00"
+    },
+    {
+     "title": "Epstein Files: Congress Votes to Override Veto, Rebuking Trump",
+     "source": "The New York Times",
+     "time": "2026-12-19T05:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "Farm bill passes, providing much-needed help to Texas farmers",
@@ -4620,6 +4641,13 @@
      "time": "2026-12-19T03:10+09:00",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1ZFbkE0bEQweVAtNGZWT3A1dmEtZjQ3RndBRHNXek9VcGRwcW95cnRaeWc3d2s1eU5zNHZEM2dBWDZwSUZzSHZFT19KMnJjTmpLZ2EtWEU2RGVEQ18xc3hlRmpHSkkyQkpVS0VFYlBQdXdhV1NuaUlxUGU2b0N0RmVrWGQydVl3MTVRc0EyN1NNQ2UtV3NiWg",
      "added": "2026-12-19T03:17+09:00"
+    },
+    {
+     "title": "After Congress defied Trump, what happens now with the Epstein files?",
+     "source": "The Guardian",
+     "time": "2026-12-19T03:06+09:00",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM050emdiUk9xa1lGb3JrWi1lcndMNWJLT0FETzhoQVgtcEJXOWxWX3ZfVWtyaW9xR2d2MTZRYloxWGt4dDhXYk8xdW1XSEV4TklvTXZBdExIcEhUbTNYWDRRTUVEUFdOZ1FDTWJFRHRtdTlEZ0xENldlOVFYY0xjWklOVnpwVC10R1F3b003bVNwczlDbnBheTVNNXBPSmFJRGFYcWhYYjlTNlphWTZrbHRB",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "연세대도 '대법원장 탄핵 규탄' 학생총회 연다‥\"22일 0시 개최\"",
@@ -5047,34 +5075,6 @@
      "time": "2026-12-18T23:28+09:00",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUnBLVDRQTlZjZnlJYWl1WmF1cVBPVThpS3dDTUlZVC1BcjBQSXNnNmlveFlpWE1ZQ1B1eEZwYXBkdnhWZTV2d3pxMUdvMFFrZWpNNzZRcGE1NXBpc19KWWNUUzg3S09uc0lIb09aVF9CekZwTFlFYzdwYk9BWUVaSkpMVnJOUDd6VDdkcGFHcUlQSWVVWDMxdUp3",
      "added": "2026-12-19T00:17+09:00"
-    },
-    {
-     "title": "Colombia’s Congress grants extraordinary powers to De la Espriella to restructure the State",
-     "source": "Colombia Reports",
-     "time": "2026-12-18T23:25+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak1keUFtakhibGdXMEFsN2UxWFBSemNwcURZY3RZUHhiQkxwQlZ6N2tuQ2dDVXZfUUxqVHB0bzRHLWFRR2tLUlNUNUlDN0FXYTNURlBKaVFQaUlXSHo4SmUtalF1THBTSkNsSVZ1OFJOTEtudVJMNklKTlVqODFDM3Q1aXVRb1B5REwzMU4zVFlQOEhwMTJVMy1RTmo5TjNuNUJSR1p1YWxmeUR1S3F6Q3l2WjRDRk04VWFn",
-     "added": "2026-12-19T00:17+09:00"
-    },
-    {
-     "title": "고려대가 쏘아 올린 ‘조희대 탄핵 규탄’…서울대·연세대도 학생총회 추진",
-     "source": "주간조선",
-     "time": "2026-12-18T23:20+09:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jWVFTSHlZeUh2QnNpUENTSm1UOFY3X2NrQ0ZQWVJVTUU4aTdsbjlfLVZQeEFic3Q4N1o4UzFKNUVteGJLQmVZdURHbnFJWWpyQzdMX0xGRm96MHVfR2drdGJESC11MVVYNnpn",
-     "added": "2026-12-19T00:17+09:00"
-    },
-    {
-     "title": "Congress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups",
-     "source": "Tech Policy Press",
-     "time": "2026-12-18T23:18+09:00",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVJsZHBwcjN2RWlnVFVmRzZCb1pVZHhvWWtudEVEUW1WLVJVS0JHUmpvbDlaLUw5dHhYWlE5cFg3RndPVm4yM1VTZjUyd3BBMUNfOGFSUUpQREphbFlzOE9uZHVZUU5pa001eC01Wm1BT0dFWGNGS3NKUW9QTHBuYy1zWl9MZEZVYVFqOXRKVmwyNXVRUjQ4SU8yRjBTZG8",
-     "added": "2026-12-19T00:17+09:00"
-    },
-    {
-     "title": "헌재, 소추안 개별 검토...조희대 측 \"탄핵, 사법 독립 문제\"",
-     "source": "YTN",
-     "time": "2026-12-18T23:18+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SRG5NWVl5Y3dMOWE0ZEFLUGc4SVF1a3N3QzRMMEtMeTdKVHcwUTQyYVdNcVlnTHdBRUFOc0pielFrQzZaV3J1dlhuZEhNMzYyS2RmcnNITkVkUGZFVkE",
-     "added": "2026-12-19T03:17+09:00"
     }
    ]
   },
@@ -6188,6 +6188,13 @@
      "added": "2026-12-19T00:17+09:00"
     },
     {
+     "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG",
+     "source": "포커스타임즈",
+     "time": "2026-12-18T15:39+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tbHJZWGh3TUNjX0pLbFF2ZE5oUEJWY0lqNFRKOUVzeTFZZmhlVW1xX084aXNGZWZLOHF4SWFvSHVOOEYyZk85OXpKc3UzdTVBWWxSWmd0ZjE",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "두산, 정수빈과 4년 최대 44억 원 계약...LG, 홍창기 보상선수로 박민 지명",
      "source": "YTN",
      "time": "2026-12-18T14:56+09:00",
@@ -6760,13 +6767,6 @@
      "time": "2026-12-17T15:34+09:00",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zRjN4UEUydXhoQjJ6RWotTlVORmNROGE5WFpYcGZzdE45Wkd2c1BFczJYN256TmtodHV4aVQyX3ozWWNHam1XVXp1Z3pMVXNOWHpqMC0xcFU3Mi1xWThrcjZnaVRBOGdJ",
      "added": "2026-12-18T06:17+09:00"
-    },
-    {
-     "title": "'K리그1 승격' 수원FC, 공격수 정승배 재계약",
-     "source": "연합뉴스",
-     "time": "2026-12-17T15:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZDNsb2M5NHJjVzJJRTVFelhPeDBXcHpOZHBSNGFGVHhqX3dDS1l6WEIwY00xNkxlTWRIYlBuWmtkS0l1SlFyZFVIdnMtSDVZSlBrVFN6NlZaVjDSAWBBVV95cUxPTzE0V0F1ek1USm9jTENIWno0TmxoNG13eGVlNVVIY2ZMaFFvTEc2MnhYSDBWRmlKanI1VlFMekRMMmJFSnVyYnktdDFocVdUYXhlUWlNLTllSlRSdHA1c1I",
-     "added": "2026-12-18T04:06+09:00"
     }
    ]
   },
@@ -6990,6 +6990,13 @@
      "time": "2026-12-18T11:43+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fenl0a203SHlfSDF5UnBYYVRVbUtld1VMUXV5b3BBQ3VCcktCNHZaZ1VTUGliUFBCQVdQZy0wZmxIbHp2RnVPTm9lZm5VYlZfLVcwenkwZTh5STJxWDBLMTU1dVA",
      "added": "2026-12-18T12:17+09:00"
+    },
+    {
+     "title": "크리스마스 앞두고 독감 급증…남가주 양성률 22.5%, 백신 효과는 2주 뒤부터",
+     "source": "라디오코리아",
+     "time": "2026-12-18T11:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FZWNsLWpzbGp5alhMV3hPX3JDeWpjVGpjOGEyYmFnOWVDa0VOTmlaRS1FUFFicGNlLU81WnMzOVdGSzctRGEzbldLZ25wY2gyNHdMZFFrSkxZZ0J2Y1lHZ3dSblA",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "같은 진단도 생체신호는 달랐다…뇌파·맥파 분석으로 환자군 3가지 분류",
@@ -7605,13 +7612,6 @@
      "source": "매경헬스",
      "time": "2026-12-17T09:19+09:00",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fbFJVN0xIODZTWXVXV1JWekw3eWlvUU0yQ3ZOUDRqOHphSW9GUF83NXhOTWlZTkh4c0VZdDctM0Y5X25xQU45dkhQeTlaUWlNLWZYeTB0aW5ENXJadW05d25kSjNpVVlzbVB0Rw",
-     "added": "2026-12-17T12:17+09:00"
-    },
-    {
-     "title": "44세·60세에 확 늙는다더니…‘통계적 착시’였다? [노화설계]",
-     "source": "동아일보",
-     "time": "2026-12-17T09:17+09:00",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56c0xfaDJvSjRhMzJRTmZMRHcyQnpKSkpMaVhsUDhLQld6SkJZYW5iNXBJQjdnMnV4VmFMcWtrb3ZBTW5OWUtCREZmTHJlazNyNS1rX1BhRmdQZldpTnNRbWVFcGQ0bldCRjhEdjVvMNIBZkFVX3lxTE00TTJ3WVJ5QzhKdUtpc2ZKemZOQUxzYXBaLXY0Zzh4VGJsaVhUeWFUVG8xQWxYbFVpelJwd3IwcU5Na3N0VkNIVDBkR05yV2Z6QUxmY2ZkZ2w5ekxpbFlnUTJXLVVNUQ",
      "added": "2026-12-17T12:17+09:00"
     }
    ]
@@ -8467,6 +8467,20 @@
    "name": "🤖 인공지능",
    "items": [
     {
+     "title": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT)",
+     "source": "Seeking Alpha",
+     "time": "2026-12-19T06:15+09:00",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckF6cGt3VTZlWXRZTmJiT1FqeUlWR3oyUGV0TkRWMjVNZGY0eV91SEVOekJoYnFYeUVWUkpxa1NONEpGTmJVNFNNNVBJQkEyRkk2cjdQU183eXppZjRpdE9BN3RUUkR2YXNUZUstWVBKS0ZKakRtR0RqYzVsV2NCNzRteE9WdVhZcUxvOEtPUEQxZERfZ1E",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "15 Artificial Intelligence Companies in Barcelona",
+     "source": "Built In",
+     "time": "2026-12-19T06:14+09:00",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRCQ1J5bElWdkNCVVpYTlZLVl9fbFFmMHB4QW9Sel9SalpXUW8wSkNmN1J5RUs2R0JPaXVDRng0WFhsRU9Bc0c4WjRjSndncmFXRE85aDlkdzBRZlFTXzY3c0VSbDllRHpya29mOHJyZWozZUpEODl0NXM4Q3dSLWpCekg",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
      "source": "AI타임스",
      "time": "2026-12-19T06:07+09:00",
@@ -8687,7 +8701,7 @@
      "title": "AI로 번역·글 쓰고도 '쉬쉬'...무너진 '출판 윤리'",
      "source": "YTN",
      "time": "2026-12-19T04:53+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tT0NZd1NpTUZvVy00Ynd2Z3FFSUpFV2I5cFpGSXAyRkxWbjhvdkRqTTVocG85RmZJTjg2MWJ3eVZ0SjRKXzRGNE5Fb3praklLVlEzS21FNXJBOGc0Tnc",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXYTRwWUhVb0tZbTUzaGJ4bHNHOGdNU1dESmFTZldHRTM5c3A3d2JvM0NzdGRFYUlGamUwUTlBVE9acGxnaEJPX0c3WVZNVWs3Vy1zQW1YR1U0TDdqOTBKUkpKcFBybUh5Q1pfXzVZWXdHbDFSbUE",
      "added": "2026-12-19T06:13+09:00"
     },
     {
@@ -8815,6 +8829,13 @@
      "time": "2026-12-19T03:51+09:00",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2tMMUJnR3A1OEcwTWxSTTcxOXNpMktJZXQwR3pRdjJLRGFEQU9LVWlqcFp4WjQ4LXBRR29GYk5wNEhaZkRsOG80Wkl2TzMyaWszcndleUlXWU9KQU1LTlJWcG5uSW45THZkOHZWdWRtTHg1WVlUNXBjWUNoVDFyUGgyVHdmRjczdlpVdE5kWXR5S3lfLXg4S2pYYjdhYVJhTThibQ",
      "added": "2026-12-19T06:13+09:00"
+    },
+    {
+     "title": "Genre Keyword: Artificial Intelligence",
+     "source": "Box Office Mojo",
+     "time": "2026-12-19T03:50+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56U0VzUDNnaHhjQXZyanozRkgxaC1YNEkyYjJiaHAzRHR0LUZSQXJZSHc4WHZWSW5uR1JBc0VSUmFsOV93XzlkSFVLeWl5VDdjZmFQZFVURFVkOFNkSUtia2IyZ0ZnQ2pNeTFGYTlKTUs4dnJUR3FsdURB",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "After Anthropic’s IPO, Co-Founder Tom Brown and Michelle Valentine Pledge Shares to Nearly 20 Million Children",
@@ -9216,6 +9237,13 @@
      "added": "2026-12-19T03:17+09:00"
     },
     {
+     "title": "뉴욕 연은 총재 \"AI發 수요 충격…통화정책 약간 더 제약적이어야\"",
+     "source": "연합인포맥스",
+     "time": "2026-12-19T01:06+09:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80cHhlUFJQYzJRUkpmSFg3RkRVejdRMXl3T3BvVlA2MnJuQ3FTZ0ZjZVVfTjhKU1pqei1LZnB5LU1WZHdsazNuLTRLN2VfLVp0emtBNDVUMUJZTXU2ZGNEeG1QYjl6TlRzRmg1NllmRE0",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "Anthropic is starting to look like the bad guy",
      "source": "Transformer | Substack",
      "time": "2026-12-19T01:02+09:00",
@@ -9276,34 +9304,6 @@
      "source": "Long Island Business News",
      "time": "2026-12-19T00:56+09:00",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeTNhSy0wRS05SG5BUjVxU2VZai1zNUhjeE9NMWhLSklqcFluSUJrSV82Zm1DaWdEVm85WXpjQmVPdE9JaWZIWEVuVE1Xd1pFRTk3NFhONHBsdy1MM21WOExfajlIMHVJOGJ2SEhvLWhvVksyc0x1SGZydENSM0NkNDRsRy14SnJFSXJrQl92WjIweVh1VjByektYQVM",
-     "added": "2026-12-19T03:17+09:00"
-    },
-    {
-     "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock",
-     "source": "Futurism",
-     "time": "2026-12-19T00:46+09:00",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVpybzRCQVRrOTRnQzExcEdWTUVrLS0tNHhrczhpTUJEeThQNEtMdVFXQUx6eVd3YWQxSVlJa01uSlhhSUJKV2N3UkppdmtLaDltX3RibzVoeHNIUVJGekY3UkZyR1FBZV9zYlpkNXpzUDdSaG9UWVN0NWtXVTJ1eEpZcDRJbUh0VVdrRTB3dDlZUXVS",
-     "added": "2026-12-19T03:17+09:00"
-    },
-    {
-     "title": "[기획] 美는 원전 옆에 AI 데이터센터…한국은 언제쯤?",
-     "source": "에너지안전신문",
-     "time": "2026-12-19T00:43+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBldzVwNUZoQUR4dWYzT19mV0JHWmJGZWxreFhaQXJYM3dwdzRub0Uzb3ZuNTl0NlR2R0tQSGVmMWRMLVFXb2t1eDk3VTVtQVJudHE4OS1UZUxFYk40TGRSTWhMZDA",
-     "added": "2026-12-19T03:17+09:00"
-    },
-    {
-     "title": "Wall Street needs you to think Anthropic stock is the next Amazon",
-     "source": "Yahoo Finance",
-     "time": "2026-12-19T00:37+09:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnJ0QTBkTktSa2RoRE9Od0l6TmVzanV5czhBLXlCTDJNSzI0T3AzOXlOYVhBTXhQSDJub2JhMy0xd2VQOFRCWGlLaWZyeFdUZlo0WXMtOWdTQTBjcWh6TnhGdG04a2h6V0JoUEFKRko4Zmw0WTdZSkV2RmFRdEY2OE5QVUwxQUxOMEpTTVR4QnNFdkoteXk0Uks1SVJ5Zw",
-     "added": "2026-12-19T00:17+09:00"
-    },
-    {
-     "title": "AI가 흉내 낼 수 없는 것",
-     "source": "조선일보",
-     "time": "2026-12-19T00:35+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUNqRHRzSnU0QUw5UWhFSEFJNE9aMlhwTzhmdDV1S2V3T2Ixc3hKdzBDVmVwd3ZHYWJRYjB1eVUxWmRmT3V1MlhJZDRxZEYyMXpvVklCdENPTjJhZzZjbkJBNmUxWjN0dVQ4QjlCY3VmaXpxODJycjlnYVBMVGdDMC15UzA",
      "added": "2026-12-19T03:17+09:00"
     }
    ]
@@ -9526,7 +9526,7 @@
      "title": "리테일 경쟁력 키우는 한양증권, MTS 전면 리뉴얼",
      "source": "데일리안",
      "time": "2026-12-14T10:45+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tT0UwenYtMXJfOG15TG9Ya2NSdTlTUGVOTFpiYzN3ZUpVQXhta0luMDV6XzJGY0JDbVg5Z0o4MFphYmlCY0lsd0N3WUNxMHptemV5NA",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObzA0Q0ZuQjVmbEFacjVRR1d2Y042bHdRdy03MzVJMmkwcHhIUThpMVhVdzZkWGxQYWJpS0p4Vm5oRUlvZmVKbG9acTZhWG5ZS19uZmhpUENMY0FUbl9MRW45TmlVdlpxNXVXWXpYQ1ZoZUNrVFJxd1NtVl9nemVwVkEzbUQ4ZGJfRW1iZmhRZ0NhT0dEcmxqUGV2Zm5JV1RnYzhqcXpiQzJSaEFoZHhsU3FnM0IzblotMC1KY1FYdFVhdGhnRFJvQ0VGV2oyMVJzTzR3Q0xGd2VyLVNsUmlyRzg4dFNvYUJ0bVBRMXcwNk53VE5xZ2Jr",
      "added": "2026-12-15T03:17+09:00"
     },
     {
@@ -10108,6 +10108,13 @@
      "time": "2026-12-19T06:00+09:00",
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa1E2bmZ1WXFvUGpLUzBzSG5rRFhwODV3NEs0MkJHTW40UHJnLWp0VmNNb3dIcEFKV0F2M0RHTG5mM1AwLW0tdmZXQUhhbkhwa25rRGpibUkzUVNadHU4YXdVQ1hQUVRTMG56ejlFT3NQZmhrc2NPSjdabmtLelNabDFtMU12ZEVtWTdsSF9tUTRORDNtbjZxLTQyM2dUcHJYTzZoS2hPN0dnZG1URjRqY1lwSC12bHk1cUcwRjFBZDB5OTRaX3NoXzdDeEtERHJVcG5qUVZwUUJpaEVYODVpbFpRaTZTTlUxQWVFaUtB",
      "added": "2026-12-19T06:13+09:00"
+    },
+    {
+     "title": "은행 달력만 탐나나요?…‘개미’ 취향 저격한 삼성운용 ETF 달력",
+     "source": "쿠키뉴스",
+     "time": "2026-12-19T06:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYVkhlTnhndGNnZzR5U29aNEs2ZlFBdWF1emJ3OFdPOEpYUzM0aXZYZVJsLXEwN3NiNmItWEdtOS0zUFE5VzRxbmEzc0NOdE1CLWwtSVFjTksxN2I1UlVSMG5kNA",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "'이정현 30점' 고양 소노, 서울 삼성 79-71 제압…2연패 탈출·삼성 5연패",
@@ -10912,13 +10919,6 @@
      "source": "매일경제 마켓",
      "time": "2026-12-18T14:40+09:00",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vVkRXUC1lX1p6eW0yUGFpZVFtM2FHcWpCZXluUGJuOTNHUDZtQWVUZGxLWHM3VktIRTI0d0pNYUdRX0FseUNhd3dmZ0Y2S1REakE",
-     "added": "2026-12-18T15:17+09:00"
-    },
-    {
-     "title": "삼성SDI 원통형 배터리, 타타대우 전기 트럭에 탑재…BYD 대체",
-     "source": "Chosunbiz",
-     "time": "2026-12-18T14:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXNZdVlkTF9rQW5leVBXSFBBcVlDNndmZ25WTk52YlY0VXhQVWRKQ3NrZ3haSG90aHY4UFp1d24tYmttdzNUcTVGZTVLREY4S2lYM2ZWNjBhMDBvS0FmWHhjblBfcmhDRVV3bUdBZk5SMjlzUGpyQVRXYlN5ZkZnelJyQ2Y",
      "added": "2026-12-18T15:17+09:00"
     }
    ]
@@ -11774,6 +11774,13 @@
    "name": "🍎 애플",
    "items": [
     {
+     "title": "그록 봇 카플레이 지원…127.5MB 업데이트인데 앱스토어엔 ‘버그 수정 및 개선’뿐",
+     "source": "위키트리",
+     "time": "2026-12-19T06:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxMVlJYjdhcGtaNEJHVmt4RWFrbHF3REVWQm93ZjVDdnpqMDJ4VGVGNTlad1dIbjlMVzFoajI1RWc0cEJWdjRYekVMWS15RExDdnJDZE9n",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "“베젤도, 금속 테두리도 안보인다” 애플, ‘올글라스 아이폰’ 특허 취득… 20주년 기념작에 담길까",
      "source": "Chosunbiz",
      "time": "2026-12-19T06:01+09:00",
@@ -12604,13 +12611,6 @@
      "source": "제민일보",
      "time": "2026-12-17T20:46+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NNGxubkZZa0RSNU8zOFlmUnJHNHRyR0tmdk45ZGQyUGFudkdRUzR5aW5DRzZMVmVLM1M4Mzk4QUJxdURPOUhoVHJnTGkyc0JUUjEyR2FBWWRManVvZUZ6MTBacmVOZmM",
-     "added": "2026-12-17T21:17+09:00"
-    },
-    {
-     "title": "남지현, 슬림해보여도 잔근육에 애플힙까지 완벽한 건강美",
-     "source": "Chosunbiz",
-     "time": "2026-12-17T19:50+09:00",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWjFtWi01SHRsQXZTT0t5Y2ZNTGhPRUYzdFZSWWpHRlFHRnZXY0J0ZVA3SDZZVlNBTUxNbU0tQk4tSnd4bEk1RV9zMmRjYkl6dEZPSUhCY25tOWw1WlljdzJjUGhFV1Fua3djNjFiX3JXTHVFWDN4NHhGZTM2VU1TS2tfdUnSAZgBQVVfeXFMTmJpd0tJam9UeHJaVFBkQTY3VmNKSG04S2MyZjhSSklRdkZmY3BRQ0x1cHdMREdKUTNoVHJINVJrWS1ycmhtRk9fOUJDTHpuYjNRMTVsa1lPZTBPd2R0OWhZU1UzRS14Qlp4emFIeXJSM0ZkZno5WjFkXzBYY2hnREtDd29QS2tDMm1Cb3hOdEVta1gxNzAxZy0",
      "added": "2026-12-17T21:17+09:00"
     }
    ]
@@ -13466,6 +13466,20 @@
    "name": "📺 LG",
    "items": [
     {
+     "title": "‘홍창기 응원가’도 KIA로 가져간다고, LG 팬들이 찬성할까...원작자 답하다 “팬들 생각이 중요하다”",
+     "source": "머니투데이",
+     "time": "2026-12-19T06:10+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44VkJNbmk0d2xucWVJcDNMS3BMWXRjZDc0Yzl2aVVsakh3bUxRZFZiNWtmMlNMUlY0TVU5bzNwNFpNaEVFNlVDMTZ6Y2hoQndJUEFmRUpsa0FFOW1Bc0JjZkhzTTRvMjIzdnfSAW9BVV95cUxNa0haWC1hUkRGaGRVM1N6bVJSeGQ4WEEwbVZaanE3V0d3cUMzY19PM2JNVXZtMHotYnN3a04zb1Y5Njc1S2FfY21yZ1JaMVpIdml1R18zYTZIbkV1UG14OEc3b0NCV04xOXBuTGlqVzQ",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
+     "title": "[흑과백⑭-백] LG CNS, 글로벌 빅테크 협력…AX·RX 시장 공략",
+     "source": "신아일보",
+     "time": "2026-12-19T06:05+09:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LZ2VRcHM2emhicFY1TWdSd3htaWFkYjRETC1qNjY4WkU0YlZBc0Y0dFdXa0xpaVh5MkFCNXZjM0ZNV29OSV90YU42NDJPQTFrenVsaHMwb2pkSzNFYXVCX09OdGh1UFpOY3EwRXNuN3U",
+     "added": "2026-12-19T06:17+09:00"
+    },
+    {
      "title": "캐나다 '분쟁 해결'에 LG엔솔 날벼락…1조 토해내고 21조 날릴 판",
      "source": "한국신용신문",
      "time": "2026-12-19T06:01+09:00",
@@ -13508,18 +13522,18 @@
      "added": "2026-12-19T03:17+09:00"
     },
     {
-     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-     "source": "다나와 자동차",
-     "time": "2026-12-19T00:13+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51UDRiQmVvb0tSUEExYWJFSnM1NjgzcVpldUdtbHpGT01odW9sanBuanVhenZfLWRSWUtXTTZORlRUd2NrNnlHZWtNeEhfcFpQWDMwRHFFWS1kOU1v",
-     "added": "2026-12-19T06:13+09:00"
-    },
-    {
      "title": "'(오)지환 선배 기억하나요' 글러브 받았던 KIA 후배, 이제 함께 잠실 내야 지킨다! LG 박민 \"2루·3루·유격수 모두 자신 있습니다\"",
      "source": "머니투데이",
      "time": "2026-12-19T00:10+09:00",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pZF81UmVlYU9VdzZDdnpnaGVnV0ZsX1B0UEU2TG42Q2p1dVNfd1M0eEhwRnZrX1pUVUtxb0hNeTZlUkx4bi1PNktTbnJUTVJIa2p1ZDREOXZRaUlZUWJEb3p5NGpvcGNKZ1HSAW9BVV95cUxQYVNDOEt6cV9XTnhubk1zdTc2c29TdmNlbGFaNkNCdldmSGY4UTZfVGVCYVFyTnA0X3hhZHI3Z0t3TURyRnU5YURwdEhoWVdFdGpMYXdYWG5vT1pMYXJNdVE4dlp6a2htR2U0TmEzams",
      "added": "2026-12-19T03:17+09:00"
+    },
+    {
+     "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+     "source": "다나와 자동차",
+     "time": "2026-12-19T00:02+09:00",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHpTekw0emxsM09sRDlCZ0xieUROQXNwUjhmd2twWmdtR08tbElOTkM1SGtkRWhHQnRUMTBsVVdNcEFHZFFhOTNpVUpJelFFR3RrZFpJMlZ3QVlPeFJRUHJIMVdEeTRuX1VKSTZMaktndFFKYXVGdDhzeWhmNlpQeGRNT2hHY0s5LUZGVENRd21DVzBiM2M1OGRoQ2ZQZWc",
+     "added": "2026-12-19T06:13+09:00"
     },
     {
      "title": "’잠실 아이돌’ 정수빈 두산 잔류…LG, 홍창기 보상선수로 박민 지목",
@@ -14290,20 +14304,6 @@
      "time": "2026-12-18T11:16+09:00",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nMHZ0RDQ4anZ4RUZlaFAyck1oMVVMSVc0YzY2Q1J3OXZtMkZLZkFKQWNYeWdGc3VJS1hmMVNtYkRZLWlibTR6NV9ENFZ2WDZGYndZSGVzOUhIS2dJQmJMWlpZeHlYcllEVnRKVV9mbEotS0QzYVHSAWZBVV95cUxOM0FqVEk1NGkwTHR1U2FlTzZ3eWRIdHphV01VN3ZsVGVFSHRzdGZxUmJlSWtkek9zTDVzUEQyVHZVbjZHbVdZZkVZb0NGTUM0MFVnMGhNaTBTemY0R2hrZnBKcF9mTEE",
      "added": "2026-12-18T12:17+09:00"
-    },
-    {
-     "title": "LG전자, 내년 경영전략회의…류재철 CEO 주관",
-     "source": "뉴스락",
-     "time": "2026-12-18T11:16+09:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FSXFLSExaSVhfajlFOUctLURPcmotVkQyajIwLVdZYUVxZk5zZlM0SS1mVU1YTmdZUUJnMUt2c0M4S1FEY2FKTTFSSU5RMldYeDdHTmJFZ2VtUTVRdTR6OC1Pd0JndElGWFNBZg",
-     "added": "2026-12-18T12:17+09:00"
-    },
-    {
-     "title": "LG전자, 서울대와 '피지컬 AI' 기술 동맹⋯로봇 경쟁력 강화",
-     "source": "아이뉴스24",
-     "time": "2026-12-18T11:10+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NYk9KMzJUc0xZdktua2c0RENYU2pLV2lrOHJYWkZYMkp1X1oyT0ZvbGJSbk01U3dERy1LbHRTQmZiQ3V2THRGX3hYRQ",
-     "added": "2026-12-18T12:17+09:00"
     }
    ]
   },
@@ -14401,6 +14401,13 @@
      "time": "2026-12-18T09:50+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sQ2dmd2dzb3YyNlJKcFBiTlEzQUtNdFdDZjY5LUxuZnk3bjN4RzBVUExVLWNqRlZJRDRqV3p2Y09RTUx2WWpaYTV6dnlYZldvTVB6TWFzNnZWakV6THRmWXBuckE",
      "added": "2026-12-18T12:17+09:00"
+    },
+    {
+     "title": "메타, 내년 1월부터 직원별 AI 사용 예산 도입…비용통제 나서 > 시애틀 뉴스/핫이슈",
+     "source": "SeattleN",
+     "time": "2026-12-18T09:46+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4RmREeHlVYlBUUUo0cGpzb1ZQczlKYWo2QzViRmUwX1Ywc3JVdnZUS2RZdmh4YTJsNTVsMElVVV9nbVBIRFREMFNB",
+     "added": "2026-12-19T06:17+09:00"
     },
     {
      "title": "메타, AI 영상 생성 모델 뮤즈 비디오 2 출시…동작에 맞춰 음향 생성",
@@ -15142,13 +15149,6 @@
      "source": "연합뉴스",
      "time": "2026-12-14T17:31+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mYXFzanZEd2x1QzRIcXg3Tjhyck5HYkxjcHlJVml2VWY0TVQ5QUtyYVZHSEhRR2VXQy02c1RWbVFoSzhMZy04d2I3cjkxOTBNWnpBeXJ4bEg0ZDjSAWBBVV95cUxPYTRINFpvT3VaVEhJZGtZZDRkaEg0cGNWbXM0YV9HMGM3djA0eWRtVVQ3WjhBY3V6azM4WElyY2NyTUVTN3ZYcllpcURBMkN1djJ4OVpvR2hMOTI0c3MxX18",
-     "added": "2026-12-14T18:17+09:00"
-    },
-    {
-     "title": "인스타그램·페이스북·AI '뮤즈'까지 2~3시간 먹통… 메타 주요 서비스 동시다발 장애",
-     "source": "포커스타임즈",
-     "time": "2026-12-14T17:31+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jUllDZjVraGJmazl6QjljSVpjWDFKTmVzOTRrdi0yNWFNa3RwbXladWlTdUNNT2lSRWZDLUZFRDB5U1l3eFdQT1BPc3hycWppSnhBb2xDUTE",
      "added": "2026-12-14T18:17+09:00"
     }
    ]
