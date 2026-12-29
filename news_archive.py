@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """2000년부터 지난달까지의 예전 뉴스를 분야·며칠마다 구글 뉴스에서 찾아 연도별 보관함에 채워요.
 
-GitHub Actions(.github/workflows/news-archive.yml)에서 분야마다 따로(동시에) 실행돼요.
+GitHub Actions(.github/workflows/news-archive.yml)에서 남은 분야만 따로(동시에) 받고, 저장은 마지막에 한 번에 해요.
 구글 뉴스 검색은 한 번에 몇십 개만 주기 때문에 (예전 기간일수록 더 적게) 한 달을 SPLIT 조각(기본 8, 약 4일씩)으로
 잘게 나눠서 검색해요. 반달(2조각)씩 검색했을 땐 한 해에 300개쯤밖에 안 모였어요.
 어디까지 받았는지 docs/news/progress/<분야>.json 에 적어 두고, 다 채운 기간은 다시 안 받아요.
@@ -11,6 +11,7 @@ GitHub Actions(.github/workflows/news-archive.yml)에서 분야마다 따로(동
   python news_archive.py --cat stock 2008  # 주식 2008년만
 """
 import argparse
+import json
 import os
 import sys
 import time
@@ -48,11 +49,25 @@ def periods(only_year=None):
     return out
 
 
+def load_done(key):
+    path = PROGRESS_DIR / f"{key}.json"
+    return {p for p in news.read_json(path, {}).get("done", []) if "/" in p}   # 예전 반달 이름("2008-05a")은 버리고 새로 받기
+
+
+def pending(only_year=None):
+    """남은 기간이 있는 분야 키 목록 (워크플로가 이 분야만 실행해요)"""
+    plist = periods(only_year)
+    return [key for key, _, _, _ in news.CATEGORIES if any(p[0] not in load_done(key) for p in plist)]
+
+
 def run_category(key, q, only_year, deadline, budget):
     path = PROGRESS_DIR / f"{key}.json"
-    done = {p for p in news.read_json(path, {}).get("done", []) if "/" in p}   # 예전 반달 이름("2008-05a")은 버리고 새로 받기
+    done = load_done(key)
     todo = [p for p in periods(only_year) if p[0] not in done]
     print(f"[{key}] 남은 기간 {len(todo)}개")
+    if not todo:   # 다 받았으면 파일을 건드리지 않아요 (안 그러면 시각만 바뀐 커밋이 생겨요)
+        return 0, 0
+    before = len(done)
     reqs, fails, total = 0, 0, 0
     year_new = {}
     for pid, a, b in todo:
@@ -80,7 +95,8 @@ def run_category(key, q, only_year, deadline, budget):
         if reqs % 40 == 0:   # 중간에 멈춰도 받은 데까지는 남게
             save(path, done, todo)
         time.sleep(SLEEP)
-    save(path, done, todo)
+    if len(done) != before:
+        save(path, done, todo)
     return total, reqs
 
 
@@ -93,7 +109,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cat", default="")
     ap.add_argument("year", nargs="?", type=int)
+    ap.add_argument("--pending", action="store_true", help="남은 기간이 있는 분야를 JSON 목록으로 출력")
     args = ap.parse_args()
+    if args.pending:
+        print(json.dumps(pending(args.year)))
+        return
     cats = [c for c in news.CATEGORIES if not args.cat or c[0] == args.cat]
     if not cats:
         sys.exit(f"없는 분야: {args.cat}")
@@ -101,7 +121,7 @@ def main():
     for key, _, _, q in cats:
         total, reqs = run_category(key, q, args.year, deadline, MAX_REQUESTS)
         print(f"[{key}] 이번에 {reqs}번 검색, 새 기사 {total}개")
-    if not args.cat:   # 분야 하나만 받을 땐 index.json 은 마지막 index 작업이 만들어요 (동시에 고치면 충돌)
+    if not args.cat:   # 분야 하나만 받을 땐 index.json 은 마지막 save 작업이 만들어요
         news.write_index()
 
 

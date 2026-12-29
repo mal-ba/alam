@@ -195,7 +195,10 @@ def write_index():
                 if p.stem.isdigit():
                     years[p.stem] = len(read_json(p, {}).get("items", []))
         cats[key] = {"name": name, "years": years}
-    write_json(ARCHIVE / "index.json", {"updated": iso(now_kst()), "first_year": FIRST_YEAR, "categories": cats}, indent=1)
+    path = ARCHIVE / "index.json"
+    if read_json(path, {}).get("categories") == cats:   # 기사 수가 그대로면 시각만 바뀐 커밋을 만들지 않아요
+        return
+    write_json(path, {"updated": iso(now_kst()), "first_year": FIRST_YEAR, "categories": cats}, indent=1)
 
 
 def main():
