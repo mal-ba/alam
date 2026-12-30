@@ -3149,7 +3149,7 @@ function studyClick(b) {
 
 /* ---------- 뉴스 · 공지 ----------
    docs/news.json            : 최근 기사 (GitHub Actions 가 3시간마다 구글 뉴스에서 모음, 기사마다 처음 들어온 시각 added)
-   docs/news/<분야>/<연도>.json : 2000년 ~ 지금 기사 보관함, docs/news/index.json : 분야·연도별 기사 수
+   docs/news/<분야>/<연도>.json : 2000 ~ 2025년 기사 보관함, 2026년부터는 <연도>-<달>.json, docs/news/index.json : 분야·연도별(월별) 기사 수
    새 기사는 들어온 지 3시간(notice_hours) 동안 📢 공지에서 먼저 보여 주고, 그 뒤엔 📰 뉴스 탭에 같이 보여요. */
 const NEWS_PAGE = 100;
 let newsData = null, newsIndex = null, newsCat = store("ncat") || "stock", newsQuery = "", newsYear = "", newsMonth = "", newsShow = NEWS_PAGE;
@@ -3236,7 +3236,11 @@ function newsYears(key) {
   const y = (newsIndex && newsIndex.categories && newsIndex.categories[key] && newsIndex.categories[key].years) || {};
   return Object.keys(y).filter(k => y[k] > 0).sort().reverse().map(k => [k, y[k]]);
 }
-async function loadNewsYear(key, y) {
+function newsMonths(key, y) {   // 월별로 나눠 둔 해의 달 목록 [["12", 개수], …] (최근 달부터), 한 파일인 해는 []
+  const c = newsIndex && newsIndex.categories && newsIndex.categories[key], m = (c && c.months && c.months[y]) || {};
+  return Object.keys(m).filter(k => m[k] > 0).sort().reverse().map(k => [k, m[k]]);
+}
+async function loadNewsFile(key, y) {   // y: "2025" 또는 "2026-12"
   const k = key + "/" + y;
   if (!newsYearCache[k]) {
     try {
@@ -3253,13 +3257,15 @@ function renderNews() {
   if (!cats.some(c => c.key === newsCat)) newsCat = cats[0].key;
   const cat = cats.find(c => c.key === newsCat), years = newsYears(cat.key);
   if (newsYear && !years.some(([y]) => y === newsYear)) newsYear = "";
+  const split = newsYear ? newsMonths(cat.key, newsYear) : [];
+  if (split.length && !split.some(([m]) => m === newsMonth)) newsMonth = split[0][0];   // 월별로 나눈 해는 한 달씩만 (최근 달부터)
   const nn = cat.items.filter(isNotice).length;
   const mons = Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, "0"));
   $("view").innerHTML = `${newsYear ? "" : headlineHtml()}<div class="kindbar nkinds">${cats.map(c => `<button data-act="ncat" data-k="${esc(c.key)}" class="${c.key === newsCat ? "on" : ""}">${catName(c)}</button>`).join("")}</div>
     ${nn && !newsYear ? `<button class="nnote" data-act="ngonotice">📢 새 뉴스 ${nn}건은 지금 공지에서 먼저 보여요 → <span style="font-weight:400">(들어온 지 ${(newsData && newsData.notice_hours) || 3}시간 뒤 여기로 와요)</span></button>` : ""}
     <div class="npick"><select id="nyear" aria-label="기간">
       <option value="">🕒 최근 30일</option>${years.map(([y, n]) => `<option value="${y}"${y === newsYear ? " selected" : ""}>${y}년 (${n.toLocaleString()}개)</option>`).join("")}</select>
-      ${newsYear ? `<select id="nmonth" aria-label="달"><option value="">전체 달</option>${mons.map(m => `<option value="${m}"${m === newsMonth ? " selected" : ""}>${+m}월</option>`).join("")}</select>` : ""}</div>
+      ${newsYear ? `<select id="nmonth" aria-label="달">${split.length ? "" : `<option value="">전체 달</option>`}${(split.length ? split : mons.map(m => [m])).map(([m, n]) => `<option value="${m}"${m === newsMonth ? " selected" : ""}>${+m}월${n ? ` (${n.toLocaleString()}개)` : ""}</option>`).join("")}</select>` : ""}</div>
     <input class="search" id="nsearch" value="${esc(newsQuery)}" placeholder="🔍 이 분야에서 찾기 (예: 금리, 반도체)">
     <section class="day"><div class="dhead"><span class="date">${catName(cat)}${newsYear ? ` · ${newsYear}년` + (newsMonth ? ` ${+newsMonth}월` : "") : ""}</span><span class="sp"></span><span class="empty" style="margin:0">${newsData.updated ? agoText(newsData.updated) + " 업데이트" : ""}</span></div>
       <div id="nres"></div>
@@ -3273,14 +3279,14 @@ function renderNews() {
 async function newsList() {
   const cat = newsCats().find(c => c.key === newsCat), box = $("nres");
   if (!cat || !box) return;
-  const y = newsYear, q = newsQuery.trim().toLowerCase();
+  const y = newsYear, mon = newsMonth, q = newsQuery.trim().toLowerCase();
   let items;
   if (y) {
-    const k = cat.key + "/" + y;
+    const file = newsMonths(cat.key, y).length ? `${y}-${mon}` : y, k = cat.key + "/" + file;
     if (!newsYearCache[k]) box.innerHTML = `<div class="loading" style="padding:16px 0">${y}년 기사 불러오는 중…</div>`;
-    items = await loadNewsYear(cat.key, y);
-    if (y !== newsYear || cat.key !== newsCat || mode !== "news" || !$("nres")) return;
-    if (!items) { $("nres").innerHTML = `<div class="empty">${y}년 기사를 못 불러왔어요. 연결을 확인하고 연도를 다시 골라 주세요.</div>`; return; }
+    items = await loadNewsFile(cat.key, file);
+    if (y !== newsYear || mon !== newsMonth || cat.key !== newsCat || mode !== "news" || !$("nres")) return;
+    if (!items) { $("nres").innerHTML = `<div class="empty">${y}년 기사를 못 불러왔어요. 연결을 확인하고 연도나 달을 다시 골라 주세요.</div>`; return; }
     const fresh = new Set(cat.items.filter(isNotice).map(x => x.link));   // 공지 기간인 기사는 공지에서
     items = items.filter(x => !fresh.has(x.link) && (!newsMonth || x.time.slice(5, 7) === newsMonth));
   } else items = cat.items.filter(x => !isNotice(x));

@@ -7,8 +7,9 @@ GitHub Actions(.github/workflows/news.yml)에서 3시간마다 실행돼요.
 - docs/news.json            : 최근 기사 (분야마다 최대 RECENT_MAX 개, 처음 모은 시각 `added` 포함)
                               앱은 들어온 지 3시간이 안 된 기사를 📢 공지에서 먼저 보여 주고,
                               3시간이 지나면 📰 뉴스 탭의 다른 기사들과 같이 보여 줘요.
-- docs/news/<분야>/<연도>.json : 연도별 기사 보관함 (2000년 ~ 지금, news_archive.py 가 예전 기사를 채워요)
-- docs/news/index.json      : 분야·연도별 기사 수 (앱의 연도 고르기용)
+- docs/news/<분야>/<연도>.json : 연도별 기사 보관함 (2000 ~ 2025년)
+- docs/news/<분야>/<연도>-<달>.json : 2026년부터는 기사가 많아 월별로 나눠요 (한 파일이 11MB 까지 커져서)
+- docs/news/index.json      : 분야·연도별 기사 수, 월별로 나눈 해는 달마다 기사 수도 (앱의 연도·달 고르기용)
 """
 import email.utils
 import json
@@ -29,6 +30,7 @@ KST = timezone(timedelta(hours=9))
 BASE = "https://news.google.com/rss"
 TAIL = "hl=ko&gl=KR&ceid=KR:ko"
 FIRST_YEAR = 2000
+MONTHLY_FROM = 2026   # 이 해부터는 보관함을 월별 파일로
 
 
 def search_url(q, tail=TAIL):
@@ -154,20 +156,21 @@ def write_json(path, data, indent=None):
     path.write_text(text + "\n", encoding="utf-8")
 
 
-def year_path(key, year):
-    return ARCHIVE / key / f"{year}.json"
+def archive_name(iso_time):
+    """기사 시각 → 보관함 파일 이름 ("2025" 또는 "2026-12")"""
+    return iso_time[:7] if int(iso_time[:4]) >= MONTHLY_FROM else iso_time[:4]
 
 
 def add_to_archive(key, items):
-    """기사들을 연도별 보관함에 합쳐요 (같은 기사는 한 번만). 새로 들어간 개수를 돌려줘요."""
-    by_year = {}
+    """기사들을 연도별(2026년부터 월별) 보관함에 합쳐요 (같은 기사는 한 번만). 새로 들어간 개수를 돌려줘요."""
+    by_file = {}
     for x in items:
         y = (x.get("time") or "")[:4]
         if y.isdigit() and int(y) >= FIRST_YEAR:
-            by_year.setdefault(int(y), []).append(x)
+            by_file.setdefault(archive_name(x["time"]), []).append(x)
     added = 0
-    for y, xs in by_year.items():
-        p = year_path(key, y)
+    for name, xs in by_file.items():
+        p = ARCHIVE / key / f"{name}.json"
         old = read_json(p, {}).get("items", [])
         keys = {item_key(o) for o in old}
         new = []
@@ -180,21 +183,30 @@ def add_to_archive(key, items):
             continue
         added += len(new)
         allx = sorted(old + new, key=lambda o: o["time"], reverse=True)
-        write_json(p, {"key": key, "year": y, "items": allx})
+        data = {"key": key, "year": int(name[:4])}
+        if "-" in name:
+            data["month"] = int(name[5:])
+        write_json(p, {**data, "items": allx})
     return added
 
 
 def write_index():
-    """docs/news/index.json: 분야·연도별 기사 수"""
+    """docs/news/index.json: 분야·연도별 기사 수 (월별로 나눈 해는 months 에 달마다)"""
     cats = {}
     for key, name, _, _ in CATEGORIES:
-        years = {}
+        years, months = {}, {}
         d = ARCHIVE / key
         if d.exists():
             for p in sorted(d.glob("*.json")):
-                if p.stem.isdigit():
-                    years[p.stem] = len(read_json(p, {}).get("items", []))
-        cats[key] = {"name": name, "years": years}
+                m = re.fullmatch(r"(\d{4})(?:-(\d{2}))?", p.stem)
+                if not m:
+                    continue
+                y, mon = m.groups()
+                n = len(read_json(p, {}).get("items", []))
+                years[y] = years.get(y, 0) + n
+                if mon:
+                    months.setdefault(y, {})[mon] = n
+        cats[key] = {"name": name, "years": years, "months": months}
     write_json(ARCHIVE / "index.json", {"updated": iso(now_kst()), "first_year": FIRST_YEAR, "categories": cats}, indent=1)
 
 
