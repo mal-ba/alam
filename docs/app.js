@@ -3241,8 +3241,9 @@ async function loadNewsYear(key, y) {
   if (!newsYearCache[k]) {
     try {
       const r = await fetch(`news/${k}.json?v=${encodeURIComponent((newsIndex && newsIndex.updated) || Date.now())}`);
-      newsYearCache[k] = r.ok ? ((await r.json()).items || []) : [];
-    } catch (e) { return []; }
+      if (!r.ok) return null;   // 못 불러온 건 기억하지 않기 (다시 열면 다시 시도)
+      newsYearCache[k] = (await r.json()).items || [];
+    } catch (e) { return null; }
   }
   return newsYearCache[k];
 }
@@ -3279,6 +3280,7 @@ async function newsList() {
     if (!newsYearCache[k]) box.innerHTML = `<div class="loading" style="padding:16px 0">${y}년 기사 불러오는 중…</div>`;
     items = await loadNewsYear(cat.key, y);
     if (y !== newsYear || cat.key !== newsCat || mode !== "news" || !$("nres")) return;
+    if (!items) { $("nres").innerHTML = `<div class="empty">${y}년 기사를 못 불러왔어요. 연결을 확인하고 연도를 다시 골라 주세요.</div>`; return; }
     const fresh = new Set(cat.items.filter(isNotice).map(x => x.link));   // 공지 기간인 기사는 공지에서
     items = items.filter(x => !fresh.has(x.link) && (!newsMonth || x.time.slice(5, 7) === newsMonth));
   } else items = cat.items.filter(x => !isNotice(x));
@@ -3287,7 +3289,7 @@ async function newsList() {
   $("nres").innerHTML = items.length
     ? `<div class="nlist">${items.slice(0, newsShow).map(x => newsLink(x, when(x))).join("")}</div>
        ${items.length > newsShow ? `<button class="btn ghost nmore" data-act="nmore">더 보기 (${(items.length - newsShow).toLocaleString()}개 더)</button>` : ""}`
-    : `<div class="empty">${q ? "찾는 기사가 없어요." : y ? "이 기간 기사는 아직 모으는 중이에요." : "기사가 없어요."}</div>`;
+    : `<div class="empty">${q ? "찾는 기사가 없어요." : y ? "이 기간에는 모은 기사가 없어요." : "기사가 없어요."}</div>`;
 }
 
 /* ---------- 🔎 찾아보기 (인터넷 검색: 위키백과 바로 보기 + 검색 사이트 바로가기 + 나에게 맞춘 추천 검색어) ---------- */

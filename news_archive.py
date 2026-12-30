@@ -53,6 +53,8 @@ def run_category(key, q, only_year, deadline, budget):
     done = {p for p in news.read_json(path, {}).get("done", []) if "/" in p}   # 예전 반달 이름("2008-05a")은 버리고 새로 받기
     todo = [p for p in periods(only_year) if p[0] not in done]
     print(f"[{key}] 남은 기간 {len(todo)}개")
+    if not todo:   # 모을 게 없으면 진행 파일도 안 건드려요 (시각만 바뀐 커밋이 쌓이고 서로 부딪혀 실패했어요)
+        return 0, 0
     reqs, fails, total = 0, 0, 0
     year_new = {}
     for pid, a, b in todo:
