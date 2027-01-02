@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:13+09:00",
+ "updated": "2027-01-02T09:17+09:00",
  "notice_hours": 3,
  "categories": [
   {
@@ -853,6 +853,13 @@
    "name": "💰 경제",
    "items": [
     {
+     "title": "현대건설 '디에이치 반포124' 1월 4일 특별공급… 1801가구 일반분양",
+     "source": "뉴스핌",
+     "time": "2027-01-02T09:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZDlPVW9hcGFkSU03RWhUVHVxXzZ0cHg4YUIzNU9GV29sMmQxd2djbEh4QnlSamQ2ajBNcmtSZDVvWE5wcGVSV2d6eU1TMy1nU3U4WGhCbGlpMndZ",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "약국 떼돈 벌겄네…한국 온 외국인들 3000억 펑펑, 뭘 쓸어담길래",
      "source": "머니투데이",
      "time": "2027-01-02T06:48+09:00",
@@ -1182,6 +1189,13 @@
      "added": "2027-01-01T21:17+09:00"
     },
     {
+     "title": "정용진, 트럼프 신년행사 참석…머스크·루비오와 교류",
+     "source": "연합뉴스TV",
+     "time": "2027-01-01T15:03+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSzlsZ0FncmczdHlhTVdRQTZYanQtb041S2M2VFpjTFlkQ0ZNOXh2Q3NuV3Npa1VQSTB4aGM4dGZGeXhvS2hXRzlDZDd1OTQ4ZUZhRWRsMUJQTXVxcjhCOFh0MmxLZzg",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "새벽 뚫고 'KF-21' 날았다‥한반도 상공에서 본 새해 첫 '여명' [현장영상]",
      "source": "MBC 뉴스",
      "time": "2027-01-01T14:58+09:00",
@@ -1204,9 +1218,9 @@
     },
     {
      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
-     "source": "매일경제TV",
-     "time": "2027-01-01T14:11+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05UWhxdEJsYXRyUFVianExRi0xNjRXVElzNXF1UU5GQjBYT19LTGFZemZ2Vmwya0Y3T2s2RVRSYTkyelZpOVRHbmRJdkFmc3hNX214alpaWU5BNGpsbnh1dGF3dXA1TWdN",
+     "source": "매일경제 마켓",
+     "time": "2027-01-01T14:08+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BU2FwdkpReHAtZEV1Q1dQcWNCMkwzNXlDNmlGTzB0a0dkbGptSTBfZFdIQmZ5a1h4blZGb1hwYkpRbTFpN2x0bURnYUZGempneWc",
      "added": "2027-01-02T06:17+09:00"
     },
     {
@@ -1677,20 +1691,6 @@
      "time": "2027-01-01T00:47+09:00",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX21vandabE9wRGxkV2p4WEdrZDY0LXM5Y1R6SzktVE9RT1B6WkVHeW1zUjZVWjN6enp4bU5NWkRwZ3llU0kxd1VwejlETEZyQ2p3VVhJcTk0eDJ3MTNmZVpJRFU3bVRFbE1OUktqdUpnbE5Wcm9YOGFBQWc3WFJWQTlDTUg5ZWtwMWFhQjRB",
      "added": "2027-01-01T09:17+09:00"
-    },
-    {
-     "title": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀까",
-     "source": "조선일보",
-     "time": "2027-01-01T00:34+09:00",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3B5XzlwU1UzaFJ3cWFjdFRaMFlueVlnam95anhFT0JMR0x5NDdYZm5KRnlYWm9rOTdlcWlQaXcyUWYxTldBZktGdUg4bzVHeWpBeEhOYzdLdWlDdGlsQ3lnS3VKOG1hU0REVEhYUTdiR2tYSnE2YkIwTTV2VWhOTC1NVQ",
-     "added": "2027-01-01T03:17+09:00"
-    },
-    {
-     "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
-     "source": "동아일보",
-     "time": "2027-01-01T00:30+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RWEo0MHBsaG5CTTBjSFNoMVI1UFJRQjJPVGVZVWpZbGxMTFlma04zbXltNFBmbWNSQlczei1FcXlGVzRmQVNVaTBkVXhwQS1ySFpaTEdQNVFIdXVhU0ZWc0ZKR05sb1VKTlJFdjFObG5nR1EtSUHSAWZBVV95cUxNZW9RQ25DSTJJNndaVnB4V1hFY2pOcjVMcmNoS1lKT29zN01FeUtBVDdvUlJHcGdXclpYWmREQUpmVDU1aloxOWtack94WjF0dnhKaEN5NXc2eko3MVIwbHo2VHd5NkE",
-     "added": "2027-01-01T06:17+09:00"
     }
    ]
   },
@@ -1714,9 +1714,9 @@
     },
     {
      "title": "새해 첫날 비에 잠긴 캘리포니아‥20년 만의 토네이도 주의보",
-     "source": "MBC 뉴스",
-     "time": "2027-01-02T06:00+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RaEVCa1NrdjZWRVgzYVBXXzVKTUVsOWVNS3ZPU1NHN2lCN0RvNUZWaEFtQmNtSndLUmljRDF1VUt3c2huUmVvOHZWcEoydU1tbDBsVVhQMG1YVzFEdldKNFVPekFSMkJDbTdVb1RpMFFwWkdDWXfSAXZBVV95cUxOcGYyU05JdVRaa2s3OXU3ejFlNkYxcXNkcjdOd0FQV1phVm4yNU9nT0tLSzB0dHdrR0JBNnFSS3RWWFZEMGgyM2hMYndERVNaeGlUT0NVYXM0SjYzbk9XRzdsenpwWEo2V3NycWpHTUFYZVRCVEZn",
+     "source": "연합뉴스",
+     "time": "2027-01-02T04:49+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENU4wVFdYS2hjVlFTTTdSUVJjYzN1R3JBRVdkbXZyWTB2VXhKZUtyZlVKaVVmM2RLQlphcHhyNGdJb3VNSzVENmtvdEVJc1ZDRllpRlFMRlZpQTjSAWBBVV95cUxNVGN2TTdFSkhjOWc0bXJZT0UtdEstZGZCM3FoLUIwVXFvMi1SZnFXeWpFUVFyVkNFM1ZaZEV5Ym5PbVRRVk42Zi1QVGJUYnpVbEFyc183b3FSVU1yeGV0cVU",
      "added": "2027-01-02T09:13+09:00"
     },
     {
@@ -1783,6 +1783,13 @@
      "added": "2027-01-02T03:17+09:00"
     },
     {
+     "title": "새해는 왔는데 돌아갈 집이 없다… 가자 아이들의 ’2027′",
+     "source": "조선일보",
+     "time": "2027-01-02T00:45+09:00",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2x4UEFfX1NUMVB3WmNXR2VZaU5EUy11T3JwdWdUbHNQek5tbU1SSFJEdmU4LUNyTVVxekFfV0dhVWNBYjFMNWJvV2E2ckdRMWZHSWpfZW9MVGVXWk9LWWtZNjh1cTJUT2pKc3NWa2czVjNQQ1RNUU16M2F0QVBzSHRNQlhfSjk5cjZVbmhsQkhFd0tNNjVIcFU2TWJUdw",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "새해 美정치권 새 바람 분다…여성·소수인종·동성애 정치인 요직에",
      "source": "뉴스1",
      "time": "2027-01-02T00:43+09:00",
@@ -1823,6 +1830,13 @@
      "time": "2027-01-01T23:21+09:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyODlzMzIyYmRjSXFFOFBlV2ZGN3AtNGUwc25zbFc0aHVxOUxSRHRFUE1McHFIb1JsRnpDV2E1UFdTYkJaQmdpOXFuVmZyZE94YWkxaERPNzdYcUU",
      "added": "2027-01-02T06:17+09:00"
+    },
+    {
+     "title": "미국: 뉴욕에서 새해를 축하하며",
+     "source": "Vietnam.vn",
+     "time": "2027-01-01T22:44+09:00",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DMUVsUVVESVBVR1d5R2c5dEJCLThSTkZKejM1UUpCdC1wSkZMRUFuODZZM2tYNl9rX2Rja3FucFpCTVViLWVTckhLc1VXaF90anppLXhnQk03Ym14NHRTcTdSLWpRTE00RTQ0WGV3",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "새해 첫날 가자지구 공습에 15명 사망‥아이젠코트 취임 후 최다",
@@ -2523,20 +2537,6 @@
      "time": "2026-12-31T19:45+09:00",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GbXpxbE5RekRBRnZGbUhyWHZTZlVTWkRzQUt5WHBsOWJVcG5vMHlaNzZCNmxZTmlETmQ3U3NDSFJIdWg0WUNSZXk4UU91d2dhX0k1NUtnYUhBdkYtV2xjLUNUVHREVjhmMVdaTXVn0gFzQVVfeXFMUHgzRXFDU2Y4R2ZCQnRmOUFuZ0xHTS1vMmZ2SGtuM3pCUXR6NXdET2JhbUJXT3lqSzVUVTRQNFJfYjdhZmVrV2VQaDhidFRxekRKQWE3alBoaTN4VjVXc2o5TUVhYWQxd3ljUDM4amRDS2dRdw",
      "added": "2027-01-01T06:17+09:00"
-    },
-    {
-     "title": "\"나 죽으면 호르무즈 즉각 봉쇄\"…하메네이, 생전 비상계획 구축",
-     "source": "뉴스1",
-     "time": "2026-12-31T19:26+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WYUR4VGZ0QWxkVV9WV2kxaktGeU5IQlZ1LWJabFRRdEF2NU83bjFId1o1NTVSeDAxc3NvX0lfQlQ3SVgtQW9seUg4THpfbGs4UWZtOUpTUzB3NGN5a3BDOHl3",
-     "added": "2027-01-02T09:13+09:00"
-    },
-    {
-     "title": "프랑스 교육장관 “시위, 폭력 전부 아냐…한·프 청년 모두 불안”",
-     "source": "KBS 뉴스",
-     "time": "2026-12-31T19:15+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IeUJyLWFrOEY0Z0xvSjdvdFhTTUNCYkR0VDdOY0Vud1J6MndVSWhpejlkZFd3bXJrNXlPU25kOUluZVZVQ3cwRUl3YXd3TnpxcDVISnpkOXdIaTU0bnpvU05VVkhWUQ",
-     "added": "2027-01-01T06:17+09:00"
     }
    ]
   },
@@ -2592,6 +2592,13 @@
      "time": "2027-01-01T23:49+09:00",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTXNjMGVWWkJTRURsVF9MN2cxZVZzWlFGR3ZEdXNFNkdSXzM1TlJjaVF5LVVCV0E3WUVhTHZzMWpNYjZUYVl5WlZQTW1JWXZ2aHcxX081aURKUnlyNjZGT0tPZ1ZWRkd1LWVsQUVDZl9PVUNI",
      "added": "2027-01-02T00:17+09:00"
+    },
+    {
+     "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
+     "source": "연합뉴스TV",
+     "time": "2027-01-01T23:37+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Sl8wVlBwaWhMREF3MmN4QW45cTdST0JhNXZ1aUhQWGExMVlDZzAzWGNUX0syYk5BcDNUeGpSREtQOXhNS0pUclNrX2NvandWdVJZcVk4SWJUS0N0akljMnhyNzl2cXM",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
@@ -2774,6 +2781,13 @@
      "time": "2027-01-01T17:15+09:00",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16OXFxNjB3enNmbTl4Z2hVVlBpNHE3XzJzR0lCMl9HR1VHNDFIanhCT2pYWEx3OHB1SjlDeTVzR2JZbGxyR1NtZnJDR1hTY3BFT0xpbWdHX2libms3RDItdDJTZUJBbUVqejhmNFAyQm9yUQ",
      "added": "2027-01-01T21:17+09:00"
+    },
+    {
+     "title": "행안부, 한준호 영문 프로필 오류 해명…\"수정 중 파일 노출\"",
+     "source": "연합뉴스",
+     "time": "2027-01-01T17:08+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVjFGS0tDUHRKd0x1TXFPRWhHQVdMcjRRamJXTXdvckI2M2pxenQwNnRkdG5wcGsxNzZwNVZKeG0yem9hOHExMWFKQXM5ajhFaGlkeHRyZjBheE3SAWBBVV95cUxORXNZcTZpdDNTVXE0azJzZmN2X01OMDFvWU43bU54bjEzUlc2QWUyTkJxNC1uYzl4UjJXMzFKblNoeVBYbFB1alFkd3dkRmJ5TzhoM2Y3QlFieU04SDNSYWE",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "’세무사 수석’, 여자친구·가족에게 AI계정 빌려 부정행위",
@@ -3369,20 +3383,6 @@
      "time": "2027-01-01T00:24+09:00",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FoSERFNmZrVzBzdlhyenlYb0hjNzZfS2FPdWV2bUNBN3h6VHcxb2hpZ01yUHlkRkxQZXZMc0xBeGJSQXpBNm9PRzdBWnl3WEdjNTBDY3hQRElZWmJGd3gzOTByYlEtQUdOUXdoeURxUTlPbXl2OWZLT19WeTl1QUx3bElxWURXamZDQUx3SFM",
      "added": "2027-01-01T03:17+09:00"
-    },
-    {
-     "title": "하사 1호봉 월평균 보수 300만 원 넘긴다…동원훈련비도 13만 원",
-     "source": "대한민국 정책브리핑",
-     "time": "2027-01-01T00:02+09:00",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3pOZm51WmNpSklCYmpXVGlRalFJUllyeWlZZEd1ZVVya2pKRmVHbnFmS3ZrbkxVay0xMTVMTDV2OENrWjh1NmpacllnX09GblZCTFJ3WDJ5RFhGZXc1cU9hNXNGd2tTSWxHT0VaR2pNM3FCZkdBdk5Ka0VqWkRDZXNwanp4RVFFY3V5Tw",
-     "added": "2027-01-01T06:17+09:00"
-    },
-    {
-     "title": "모두의카드 ‘출퇴근 할인’ 새해부터 오전 4시로 확대…새벽 첫차 타도 혜택",
-     "source": "한겨레",
-     "time": "2027-01-01T00:01+09:00",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02S19idEF3TjNQWnE0Ykx4Uk1SN2N4cG1PSngtWDRjNDhZX3hhN3ZqTjdDOUhhMzBYcDUyM2dLX18xaGRXNjJOQXNiVVJuRHFIWGQzXzBSV1YyT3hhQUt5TzFTV0ZQRV9NMXVrT1paS2FGQQ",
-     "added": "2026-12-31T12:17+09:00"
     }
    ]
   },
@@ -3390,6 +3390,41 @@
    "key": "diplomacy",
    "name": "🤝 외교",
    "items": [
+    {
+     "title": "A diplomacy that touches people's hearts | Daily FT - newspaper",
+     "source": "Magzter",
+     "time": "2027-01-02T09:14+09:00",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFN2WjgwNHpnMHBKWDNmWW14Wlh5aGV6bnFIdHZRdU5KWWdDS0JqU3RLLXE2ZEFVQmFyYVdLdE9HdWVLc1ZoS1hsbktpdG0wbUlwM2h5Ulc3YV9VM1VIanp2MnNUYTRHTXA4MGx6U1VxV0hIdkRrM3M1VHVCdUVzY1pxWGYyX2FhclZxLUFCb1Z1d0pN",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
+     "title": "Russia, Ukraine enter two-day New Year's ceasefire",
+     "source": "China Daily Global Edition",
+     "time": "2027-01-02T09:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1MzZHNPSE1pNlhXVTdpbXRNR1VhZEw5bWd4MFNRMmEyYllkeGN4Q3BMY0x1UXFUZDFsQWpBMnpqTkJyUUNUM2t6Y3VhQm5Ob2dqTlA4aGlaWmtQcF9OblZSQVZqb0NjSDlSMEJScm56RmcxTWw0MzY5aEJLbENGNU1n",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
+     "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+     "source": "The Guardian",
+     "time": "2027-01-02T09:12+09:00",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
+     "title": "Forrest Frank And Tim Tebow Headline Pepperdine Worship Summit",
+     "source": "Canyon News",
+     "time": "2027-01-02T09:10+09:00",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGZSdGJkNDZVeXJCLTgyemhyWnRwS1VPeGI4eEN5RmhCVTlYaUZnZ3lZYnhwVU5fLWlxMHdwcDg3SzR6aG9GSzZkSUc0cmFuMUhWYy1UZVdyQy1HaG5jTzZhWDY3Mmtoak9qU0RlaWxkSHI3enRybUdOZzlybEFrZ0tCOC1ZaEZkVWM1czJUdEFWSjdwWEE",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
+     "title": "New Year's ceasefire ends as Ukraine braces for renewed attacks",
+     "source": "Yahoo",
+     "time": "2027-01-02T09:03+09:00",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREpfak1FSzhzekJ4VmdnWlJiUUN1UUVsYi1YRWtPUzNmRGdJWGdIblhBQzNEWkNwdnZMajdhRkFfWFllQTJZOXozdlBKTEt6dTR6SjZxblFEaEpITUp0Y3E0QXhNc0l2ZmlkR2ozRE80VW9yckJQNWc4OWFkc1Q1QTA3SjQ4MW9ndmVmanBrUHZwMmN1TkJ3",
+     "added": "2027-01-02T09:17+09:00"
+    },
     {
      "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
      "source": "The New York Times",
@@ -4194,41 +4229,6 @@
      "time": "2027-01-01T19:09+09:00",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVdVBNZFNjRkpuXzlnUFNSUXQ0dXJBel8xLTMzYklqS2tWXzNkNjhmSkNjUWJ4Z0w1ZTJCOFZUZ0ROb0RlUV9TMEtpdTZ3RnEtM0ZJM19MY3l3VVdTMVJuUlo1Tzg",
      "added": "2027-01-01T21:17+09:00"
-    },
-    {
-     "title": "US, India sign trade deal on G20 summit sidelines",
-     "source": "AFP.com",
-     "time": "2027-01-01T18:57+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sNGNCdnNIbHRQRU9DcGowVExZYllfVXhsYUVfNllxLWNvcnJmT3llNWluVnREN3NYenp1YmQ1RVRlX25tNFo1ZFVRSQ",
-     "added": "2027-01-01T09:17+09:00"
-    },
-    {
-     "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
-     "source": "The Kyiv Independent",
-     "time": "2027-01-01T18:48+09:00",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb2xrWEh3UTltdVR6b2x5bkxsLUd0YnRuTlVzTFE2TEFoT0JJWl85bUd0cjNxU2h5VDNKNWU3S0ViMk1iLU9waXcwYkFoTmQ5NzVtV2tudVg4eDJ3UVRjVGV0bmlYazZBeWg0cUJqMGY2Tl9PSFptWnhMYnZqQkVEVGFFenNUQ1hlZlZuZkU1RVFnWklnejA0dWpoazdMS3ZVVWs1MDhNQTJBYjVPQ2tqcTBzdk5peC1tYlZ3WjdmVVhCRzV5ZVpOU2QycldfSzVrVXVxR1I5ZjFqaFJwcTktRVRHN0FVY1gyeUE",
-     "added": "2027-01-01T21:17+09:00"
-    },
-    {
-     "title": "Russian army violated ceasefire, shelled border guard positions about 140 times over past day – Demchenko",
-     "source": "Ukrinform",
-     "time": "2027-01-01T18:46+09:00",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVTd3Vi0tcWNzNkl4Zm11Zlo1MGhWQk9Gdl9UTWRMNHpYSFBWVnF0RGtiYlhVb3B4RXVHMXFEd1RaSnRCdmViaTU4cXRWTUNkbUdUb1FiTklzazJlT1k2TDlUNWluTzhlVXVfeW83S2cwS0NIUlQxZGNJMktIX3F4Uy1Ud0lXS2FlRm1ZNU1pRDdaZVFVbjFraXFjaklyTVNmdXJoMEVqbmx6QTdIVkw1Y091YWRPOWtIR1hoUWVaUmRuQkRhTDE3UFpIUGxRQ2YzSlhRMW02QzFnRVdFQno5Qk81R0Z3c3fSAewBQVVfeXFMT1BlS1Bfd0loTlVJLUxlWF9vTFNiUm5LcHVQMFl1WHllOW5lX203c3gwNmRWRlpEMjdTSkpJOXlhaUxsV3ZnLUdySVpQQ3VGQmR3aVpSeS1KSklJUWMweExwdFpNZXFMSXZmRzh0TFdOYXUxUmxoTjFPaXVrLWVXZ19nWGtEenVMR0RZU2dNVDhINGE1QUlLdTViaXp6RHpqNndpRW9xZ1JxeTIxbEVzV2VsQ0RRWXg3ZWhJaEdjSHB2cWJZUG9Td24ySElDaktsTWp4VFJBbGVPbzJaS3VrcG8tVGIwSEZpeklkQVA",
-     "added": "2027-01-02T00:17+09:00"
-    },
-    {
-     "title": "15 injured since ceasefire began on December 30, Kyiv says",
-     "source": "France 24",
-     "time": "2027-01-01T18:23+09:00",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0d5S3RNdnB0eWF0ZUV0MzNQRjZnNGJvT2Vrd0pNbFZlSFNqNFJSYkpRaFdHM3lfYjA1NWQyTkxpOTFEcGpEWm5kT1J6VHhiQUM0UmVocTFSMnY5RDV3cV9rZUFnR1B6bDJJZW1ZZ1h0Tmd0eENaZi1YNlM4SnpjUGdMLU1JOU9xMElqVGVB",
-     "added": "2027-01-01T21:17+09:00"
-    },
-    {
-     "title": "Poland Sends Diplomatic Protest to Russia Over Drone Incursion",
-     "source": "Caspian Post",
-     "time": "2027-01-01T18:22+09:00",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa3VIQlpvN2Y3dmxNNjFPZ3VRR2lTOTNCUXZBbldnc0o5TmR4U1RjWnZoRFZoQW5NRXRBcnFCQm04Z2N0VUExQW1IZHBUOU9fLVhmOHhsRlhGaFJIbndhek9BZ1Z0R1lCelg1ZzV2ci1mcmJuTVU3Zy1ONm9wQlpQMTd2UW1BMnhzQnhHQ09HOFZ4dHROZnF4VGtB",
-     "added": "2027-01-01T21:17+09:00"
     }
    ]
   },
@@ -4240,7 +4240,7 @@
      "title": "“임박한 건 없다”더니…트럼프, 하루 만에 이란 공습",
      "source": "에너지경제신문",
      "time": "2027-01-02T09:08+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zZW43YURuNlp6MWNlZXNfcm5XTWtsY3ZDdmpYZjJjSlZmbUFxLWJaSGNFVHQ5d3pjNE05djlqeExhdGFjQWltQnpXZW5aa0RWR0pBMFZsMUtwdTA5Tmp4SXhFMA",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FeEU5TDRJMEJMaDFHeTNhM2s5WnRHdW9Fc1dDbFBvU0FPMWJXdDZWRU5YZVJRQ3hSZzB2bld0OHJKTm92dDZ2Zlg4c2xmSDZ6OWNxTGp3MGFwSkk",
      "added": "2027-01-02T09:13+09:00"
     },
     {
@@ -4249,6 +4249,13 @@
      "time": "2027-01-02T09:07+09:00",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1VsSDVhYjBRWEhkenRwYnpZTThYV0VLXzhsNmtQUlBvMEo3ODVud0JvdnFORENfU2hSZlROdTUyVHJldVBZQnA5NUFuUU5HOG55UG16akYwNTZuMmNpT21aZkYycDNyd3B3ekVpOGZMMF9LM05MWkRaM1lqeHBmLXBzTGpKb1diNXFtTlFfRU1ZT1FvNzdQRGMycGFMTjFrNk9TR1gtR1lrS29wQmZtQ29mM2k4VWlsalZBRmZqMnlQOXdwZmRwOWY2cFp6SzBWVlFSLW9jV1BHY2N4Z09ZQ25SbTB6T3BIOFE",
      "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"(종합)",
+     "source": "연합뉴스",
+     "time": "2027-01-02T09:06+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OMlc4M1dadG1GR1NDQkwxVU1JY1NCUlROc0FLdjRGSHlWTjI3LU1uQWdXblJRSTRNNVlNRUZrUGJLeXNBdHNlMUQxYlVHOEpuaU91eHdTZHNiTTTSAWBBVV95cUxQN1lVVVduUExWRXdveFFhMXBxVFFmRXFtSVNUXzA2WjhtTlRoYTUyOU9GZm5wcGJPbzREbjNwNjF1LWdObG9XMzhWU3N0a091TFF2Y3RzM3dXbUpGamREdFc",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "‘탄핵의 늪’ 李, 국힘 비주류·중도파 손잡는다면",
@@ -4405,18 +4412,18 @@
      "added": "2027-01-02T09:13+09:00"
     },
     {
-     "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-     "source": "The New York Times",
-     "time": "2027-01-02T08:22+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0VDVEwwcWtTVWdiQWxURVFIbmtyZC1DcWlvRGRzN25wQk5CS21CRnU5Qms0RFk3M0dmQ0xFQmRSbHF1amxyYmlHU3FJMXVVUXRienA2QXBhdU04U3JYT0RRamhJYVAxUnZqRVl0cHpZekp0OEpFbTQ0UHlVM2dJU0ZR",
-     "added": "2027-01-02T09:13+09:00"
-    },
-    {
      "title": "[속보] 미국, 트럼프 지시로 이란 공습 개시…테헤란에 폭발음",
      "source": "대구MBC",
      "time": "2027-01-02T08:21+09:00",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZVFJaeFFHSm1PQlZLV0Rvd2VqbjRQVlJCSjE2QVZ1LTBlT3FRSFoyUnE5Y0JveTQ5al81Y0JXbHJFUXhMcGRKc1lXYmk",
      "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "President Trump Considering Further Military Action",
+     "source": "news8000.com",
+     "time": "2027-01-02T08:18+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORlQzQlQ3Mm5BYU5Pel93RXRQTWpuaW9td1FWdll1RUdqdmdkdkFwaldwX1hDdWpkX1g5LV9JT2haM05TQlVUcHBCbldBbkVhS1RBNHNXWEdTUWVUTTMybmUzOEhDaWFRMmJhdElTRV9iWkc3MzVyajJvNlh5NUFxdHIwZlIyQUwtckNQcDBFdDlvRjh0Wlktd0NBZHNXMHFLdmJLVkVXb3BDTEE1U25OMTNvRktRMEgyU3ltRjk4TVdHMlhoXzQydg",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "Brazil election results: Lula is re-elected",
@@ -4524,10 +4531,17 @@
      "added": "2027-01-02T09:13+09:00"
     },
     {
+     "title": "New Congress to be sworn in on Sunday",
+     "source": "WDEF",
+     "time": "2027-01-02T07:38+09:00",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93VDRvaDJTWUhKX0QtYkpQczI4RjkyeEtTb0tXX0JBQkhjLXpfdFBOVUVQcS1zZjczaVlfV0hPV0FZZ2hCeHJsVm1QNDZKekxCU1o4R3kxYzhQdzltM192VE13by1tWVR3aEw4",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "英, 이란 공관 직원들 일시철수…버넘 총리, 긴급 안보회의 소집(종합)",
-     "source": "연합뉴스",
+     "source": "연합뉴스 한민족센터",
      "time": "2027-01-02T07:32+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51V0ozd1I3VDVqbXBrd3pYaXhXTDBydGs3SWoyeVV6LURyMTNHb3ltbkMzREVpZ2xOa1JqNnpCY1U0RGRNOUJrLWk3d0JTWHVvV3FDN2lndEdmaFpEYWJZYdIBYEFVX3lxTE51V0ozd1I3VDVqbXBrd3pYaXhXTDBydGs3SWoyeVV6LURyMTNHb3ltbkMzREVpZ2xOa1JqNnpCY1U0RGRNOUJrLWk3d0JTWHVvV3FDN2lndEdmaFpEYWJZYQ",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUSGNpWVM2Rm5BYnNsTlYzTElCb0ZiRndtZFk0Y201ZElnNFF4cUJ5Q01ZWk9lZ1VNLS1PS0NzUjhnNnhMNnlXR1YzbjVaRHhIX0dkcWt5Z0tsWFdDWWZaYnN5a3h6Sl9NQXFSLUZpLVVNcHND",
      "added": "2027-01-02T09:13+09:00"
     },
     {
@@ -4599,6 +4613,13 @@
      "time": "2027-01-02T06:53+09:00",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03NTE3X0FPaTVSbVU5cEZ4ZHJfaGdxTDlSaWpDNnJGLVhjVTZaM2t4WDFIZlpDMW50ajR3WExCZFBzNml3X0NOdXd5YUpNNjJNNVBmM0tSTmd4QQ",
      "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "‘Can’t take impeachment off the table,’ says House Democrat after Trump’s Cuba strikes",
+     "source": "NBC News",
+     "time": "2027-01-02T06:53+09:00",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNkRXb3NKNkhnY0NVV3E2aG5heHpnSjB1UmctaGVKWDI5OEd6TzZOR0g0UjN4dGhZb1FNSUVLNC02aXRiQXBqT1A2TFRzeEE5dFdlVGNvTC0zWFNqOGl1Nk9VYmt5THNHaWdqUm9ZNU9GUy0xNUxOS05Ca2JWb1RSWWcxbjlzb0hHenh1RmVjUjFyeTFPLWtERVlBTjlwcnhoMTFaUU9TU25FcG9HbjAxV2FrWHZjSmRBcVJqSkVsbkxuMEJwWkgzczdOeTJmdEpObk96SFV3cXRndw",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "Commentary: SC can teach Congress about the problems with credit card interest rate caps",
@@ -4694,7 +4715,7 @@
     {
      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
      "source": "Axios",
-     "time": "2027-01-02T06:10+09:00",
+     "time": "2027-01-02T06:14+09:00",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA",
      "added": "2027-01-02T03:17+09:00"
     },
@@ -4773,6 +4794,13 @@
      "source": "AFP.com",
      "time": "2027-01-02T05:29+09:00",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QZ0lKOEhuTmRxRWVmLVlCdHFpY1NRMWlFQ3Zkc2pYZlNyOExadGNmOVdoREVvLW9HSmZZR3ZrRmVEYVNCb0xGTWxicw",
+     "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+     "source": "The New York Times",
+     "time": "2027-01-02T05:22+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0VDVEwwcWtTVWdiQWxURVFIbmtyZC1DcWlvRGRzN25wQk5CS21CRnU5Qms0RFk3M0dmQ0xFQmRSbHF1amxyYmlHU3FJMXVVUXRienA2QXBhdU04U3JYT0RRamhJYVAxUnZqRVl0cHpZekp0OEpFbTQ0UHlVM2dJU0ZR",
      "added": "2027-01-02T09:13+09:00"
     },
     {
@@ -5047,34 +5075,6 @@
      "time": "2027-01-02T01:50+09:00",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU2owMkdHbVR6M0hlaU1GdURicjhfRi0zOFd3YXRjaU50RkI1X1JpMkFKWHk0Rl9TZnVYSE9LMHd5dGllbF83VE9qV2tyNi1UZ2NMZ3ZTQ29vdFdqcTg4cVNkWHlIcW5JZUZCWUJoTS1MQzVsZVI2QVlmQkF5WEhGa2NjMzJEaEZJTUl6NkM3ZmF6bzJ3UmI0ZlFvRi1FSUpTOHRNVjBXaHpYVEtIMXhLSmFlcEVKNkRUOE5FWnpQTk1LbElLYnMw",
      "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "與 “대학생 아니라 국민과 더많은 소통”… 탄핵 찬성 여론전 나서",
-     "source": "동아일보",
-     "time": "2027-01-02T01:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "탄핵 가감점 이어, 이번엔 ‘당 쇄신’ 꺼낸 김민석",
-     "source": "동아일보",
-     "time": "2027-01-02T01:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04X19NV3EzaUN4M2xtaXhIcDU2WG4xZnpOMGFEWU9kS2pNN0dXQ3VNWTA3SHk0WndmenUyS3lkV2k1Vi1BREwzT0FvRnhnV2JvU2pGN2ZwVzQ1MHpmd2NVQ0o2TTRzME9NcXRsRUNtNFhmVlp0YUJn0gFmQVVfeXFMUHBzeTctNHRza0pSU3FmNnFIN2ZhUGNZU010bmVKWVFtVUJEdWVoNGhhZHQtQXU2ZDk5ZzRpV2J5Z2xHSEk1RHhaOXBOdzdkai0wUThhSDUwdUl3TXF5azFON3FIMHlB",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "트럼프, 캐나다 車관세 25%→35% 올리며 “韓 막대한 흑자” 언급",
-     "source": "동아일보",
-     "time": "2027-01-02T01:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oWDlBaFBIV0FxbGRDcEIyOUV2cGlFb2ltRmMxNmtCbFdTQzFKc3NlNGJIUFNacXBRMU1tcGlYWXFDdmtzSWJPXzRTOHdHWW5sQ1h3OEcxdWtHMjFtdjdjdnZnbWE3QzZ0WVE3bnFiRlg2R3PSAWZBVV95cUxPa05SM1Y4VHVBTWZnQ0hnQnZRR2ZlT3JndjNSSDBqUXpIV3k2UW5wU1pfWld5cFhKRjNabFkyNU9ONTRGX0lrY0lkZUhqVWVaOG0yMjN2SW5CYTRWUWZYUDBmMWtYVWc",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "Note To Congress: Four Ways To Cut The Pentagon Budget",
-     "source": "Forbes",
-     "time": "2027-01-02T01:38+09:00",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGVYd19NY2MxZmpmN0N3dnRoM1U0X1VYeWhiM1h6Q09YaHNEdF8waTdpTGxRZWVRRERCNVlWb0FxRkpoLXJXaUZFUUVsY2I5VDQ0dElSaEU0ejRQcnI4a2RvSkVyWEhDQVprTERFVjNONUppSW9UcWxqTDdKUGZLOTlaeVpSR09VRzQ5Q1NweXJGVk9SMGZ4M0kwcEJOclpWcEpKZ1FRb3kwU3RzVnc",
-     "added": "2027-01-02T03:17+09:00"
     }
    ]
   },
@@ -5082,6 +5082,13 @@
    "key": "politics",
    "name": "🏛️ 정치",
    "items": [
+    {
+     "title": "한준호 영문 프로필 ‘서울대 철학과’ 표기…행안부 “전임자 학력”",
+     "source": "강원도민일보",
+     "time": "2027-01-02T09:09+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKMTdmenh2UG91XzlvYUxjTmIxVzNXOC05SVRsREtYZEMxelh2NmdJUzB5QlRiQnRiX3dDSmtxSUtWUXB5UExoWjk1aGhxRFd4V1ppZE5FRG1RVENOU2VtQ1ZTT3NpMkU",
+     "added": "2027-01-02T09:17+09:00"
+    },
     {
      "title": "[속보] 박지원 \"우선 조희대 탄핵 매진…당내 갈등으로 국회와 정권 넘겨주면 안돼\"",
      "source": "프레시안",
@@ -5913,13 +5920,6 @@
      "source": "동아일보",
      "time": "2027-01-01T11:34+09:00",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6TUo4ZGc5V2dOZlNMbjF4STRfemZFSk9KVkFremdxa09OVlJVeDlGSmR0cmlLdU0wRGJja1FNdUxDWExoU0tPUVFjd0tBTFI1Q1ZmVXo2U3lkeDdjQVN1aFp4T0lhaVJ6ZTAzTTFlSnFpUW55cXUw0gFmQVVfeXFMTXJ3OXlQZnpMUjVuMDFtTGNKTVlTQzdhNjlwc1h5WXE2dmlCVG05SktmUEFxdU9zNExxc3E0ZE5sbW5sT3FBQWdHOW04VU5VWTJsVTZndVR1dUxuWU9FLU00QVk0cHRR",
-     "added": "2027-01-01T12:17+09:00"
-    },
-    {
-     "title": "[신년사] 이재명 대통령, 양극화 해소에 국정 역량 집중하고 통합 정치 약속",
-     "source": "로이슈",
-     "time": "2027-01-01T11:27+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RTzlQTGtBYWtaeEpuMW9vRE1fQmpXZ3hYUmU3THhOMEg0OVVDa0pHdVBQQXRzMjZoWWNpUWJobTFyRUNVcHM0Yy1mdUdvRmZjMlFmaDFXbXVfa0dpRzJtbmhSa25DNUZ6aTY5d0pxRDhCZ09zUDdSUFZR",
      "added": "2027-01-01T12:17+09:00"
     }
    ]
@@ -6775,6 +6775,13 @@
    "name": "🩺 의학",
    "items": [
     {
+     "title": "“위암도 백신으로 예방?”… 헬리코박터균 부착 막는 항체 주목",
+     "source": "하이닥",
+     "time": "2027-01-02T09:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45cDN4MmR5Q1hfTC02WFh5VEFLVlpITnFhbzVpWmV5QkZ5YV9oTlVvT3oySFI2SXNSMGw0d1BrSHR4Zzk3TGw4MkJ1QURGdGhfb2JHcWR6QXo1SmFhQ0tfRFhISlg5VnJnWlE",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "당뇨발, 작은 상처도 신경 손상·혈류 부족 겹치면 악화",
      "source": "이데일리",
      "time": "2027-01-02T07:21+09:00",
@@ -7605,13 +7612,6 @@
      "source": "약사공론",
      "time": "2026-12-31T05:49+09:00",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UTlgtVVdWaXRqeUp4dC1FQ3B5VWo5NGxpTHZ6NEdPcTRDWkN5cy1pRjNKU1ZmV3MzdldrbTlxdjR3a2ROQnhoM1A3ZUQtNFFmV2JzcTU2WVRZa09GTVVtN0dCajRzZEIzc0d5LQ",
-     "added": "2026-12-31T09:17+09:00"
-    },
-    {
-     "title": "[건강포커스] 고강도 인터벌 트레이닝 효과는…\"우울감·불안·분노 줄어\"",
-     "source": "미주중앙일보",
-     "time": "2026-12-31T05:26+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tX3hTUXJlS2ZWcWRlS013Q2lRNldieG4xSjNLR1lXLWZDNkpMY2xpaEh0azdtdDR2ZllPZERpM2F4TzZVbjM5a2J2ZWtsdVNRQnZLcVowVFJTaThQelhla3RR",
      "added": "2026-12-31T09:17+09:00"
     }
    ]
@@ -8467,6 +8467,13 @@
    "name": "🤖 인공지능",
    "items": [
     {
+     "title": "이란 드론에 흔들린 'AI 야심'…걸프 데이터센터 여전히 마비",
+     "source": "매일경제 마켓",
+     "time": "2027-01-02T09:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VUmRyMXB6c0IyVDZPamVOQ3JPWTV1UWRNTXJwTVdKcTNaWGl4M1EzQ29RaXRMbUZTTGJsYVh1c1pRcGpXcDNIY3ZEX1p3aFkzZlE",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "China Proposes Law To Keep Artificial Intelligence Under Human Control",
      "source": "Sarawak Tribune",
      "time": "2027-01-02T09:09+09:00",
@@ -8607,6 +8614,13 @@
      "added": "2027-01-02T09:13+09:00"
     },
     {
+     "title": "[신년사] SK하이닉스 곽노정 \"AI 시대 메모리 주도권, 변화 속도에 달렸다\"",
+     "source": "뉴스핌",
+     "time": "2027-01-02T08:47+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRS1PUEJxdXlHR2txNzRWc1pUUUR2QzUzR21tLW1CRG9tZDhnRkNtQTE5NzNSOWVFZHVBd2t1cXN2bVB4ZDVWNE1PR0luTXpzaHJkS0l4US13c0lz",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "AMD, 차세대 MI450 앞세워 AI 반도체 시장 공략…오픈AI 협력 주목",
      "source": "제민일보",
      "time": "2027-01-02T08:41+09:00",
@@ -8710,6 +8724,13 @@
      "time": "2027-01-02T08:16+09:00",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU3dVc0FQQTdlVTRwSlJCX0VtZkQtWHdHT19qYzVBR3F4cWgybzRwNFY5RW0xUWwzZjJ3eDJtYXBsUGVmYnZzZi1TcDZGWk1EWUZlbXBrVlJfM1RSdGFlTHBjS09ySEI5MTJzOVZTN2c4M2ljNnY1Q05uaHREaTY2LXMyYWMyNlE",
      "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "Anthropic apologizes for sharing Claude chat titles and location data",
+     "source": "Quartz",
+     "time": "2027-01-02T08:16+09:00",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU3dVc0FQQTdlVTRwSlJCX0VtZkQtWHdHT19qYzVBR3F4cWgybzRwNFY5RW0xUWwzZjJ3eDJtYXBsUGVmYnZzZi1TcDZGWk1EWUZlbXBrVlJfM1RSdGFlTHBjS09ySEI5MTJzOVZTN2c4M2ljNnY1Q05uaHREaTY2LXMyYWMyNlE",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "인도 아다니그룹, 1,000억 달러 투입해 AI 산업 패권 도전…원자력 발전까지 사업 확장",
@@ -8836,6 +8857,13 @@
      "time": "2027-01-02T07:36+09:00",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE",
      "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "Anthropic Says It Sent Claude Chat Titles to Fraud Vendor Sift",
+     "source": "Startup Fortune",
+     "time": "2027-01-02T07:35+09:00",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFk4ZGtWc3VuY2RieVhlanl6aTdSM3h3UDNVLUQ4UjlqVXliZjJMazFGck10Y0JkSHV6aTlVLTU5OThKWndIYkJnaVlwaGstZWlpb0VDUnpLSEg4TVd4Mk1NcHlIaVcwTkRMLWVkMUMxTnNHZ3hTUDJCVWZBTmF1TzdQcXlwd084bm4yOXJfM01mUThl",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "Artificial intelligence, science, robots and the economy",
@@ -9188,6 +9216,13 @@
      "added": "2027-01-02T09:13+09:00"
     },
     {
+     "title": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+     "source": "Mashable",
+     "time": "2027-01-02T02:52+09:00",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "Anthropic To Strengthen Data Safeguards Following Privacy Issues",
      "source": "Nasdaq",
      "time": "2027-01-02T02:49+09:00",
@@ -9270,41 +9305,6 @@
      "time": "2027-01-02T01:42+09:00",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNTgxazNIVW8yUFVJQXRfNElmbl9JSF9yQnN2SzVRdy1MUU1DVDhqSTJ1ZklIeFhEVlVYQkx2cWVESDhpOEdyN0ItcnZXSlVGSW8yaEYzVVROZ0JOYmp1dEdlYWtlMXB6czItUWZ2eUJVSWltUjdCZ1lKM0toa1J5VWdiQjlKVEFUUWNzcmU5X1pqdE5CUXhPSTdZLXNwemo50gG0AUFVX3lxTFB3YkZza0x2aE1Bb3lTQ1JDUWl6MmlDM19pbjZLRjBOMmFoZDRsVklNS2IzSmVZQndzQmdPVHg1SHp2YVdPcVZncEhrUzlkRGJwVlZka2ZWNkc2VmtLYWR6TFltMXhSQ21KYXdlOHdMbXZVY0VMTWt1eTh0NU45V0E5QTBWYlVZRFVZTGZkN3EwM2NlV1ZwOUN0NEp6T21KNjRtSldpR1l2bGlnTkZmZVdaOHVYdQ",
      "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "4.6조 마중물 최정상급 '프런티어 AI' 개발 본격화",
-     "source": "YTN",
-     "time": "2027-01-02T01:41+09:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3VW53VTh0T3hwTDZDd1I5eDYwVV9GdzA4T0VVcmNlSHJrQ0U1YVRzbU81enc5TzRReVgwOFFmX1ktZVd4RFZDRDFrOWhmVUtfUGp4R3hGWlFYTGtkUGFvTmQ3dXZyZ0lNeG9UR1pWei0yTk9scVE",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "Hidden module in Claude Desktop raises privacy concerns after Anthropic confirms secretive test",
-     "source": "The Cool Down",
-     "time": "2027-01-02T01:39+09:00",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0ZPYzZtaFNUc1ZxX0daa0lLTlh3M0ctd3dCdzdYcExGNFhBT3hDQ0NIMTVELU5qVTh4WVg2aDBqTmZMdHVfNGFZMWYyRFEteUVDWjRsSnBXV1cyajdpcWtSOXp0cUIyVWtkSkRhaWhCSW43TjhzMS14RGdybEY3TmUxN3BWQ0ZjWENaRWpseTg3dw",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "OpenAI Codex app sent code with analytics switched off",
-     "source": "Resultsense",
-     "time": "2027-01-02T01:32+09:00",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalc5UklJWHBxbGYtMGdESVB5VEZlUWJPcWcxc0xJMUJ1VkgyOGk0Qm9BRGxmLXVTUWFTaEdmdGNJWTBVcWw4eWR0eVp1aVVRbU9GVnNCMlhJeE0xZlBfR2k3NU9URDBQZjNvRlhQaEg1VjhqWXdMUHpCbEtMWkpWYjk3NjNTZVFDdXFaTVRsengwV2s",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "챗GPT 스카이다이브가 윈도우에 먼저 왔다…마이크로소프트 코파일럿은 아직 테스터 단계",
-     "source": "위키트리",
-     "time": "2027-01-02T01:31+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IS0M3M3p2NXlQbG05dVQwX21VYVVnOWtSYTJGbDZHUl9ESmdCUlRtcWgtWFc2Vk4wUmttckdBcUpFOGlRWUdiTmFKSl83X01Qbllqa0Rn",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
-     "title": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years",
-     "source": "Yahoo Tech",
-     "time": "2027-01-02T01:31+09:00",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0RQTlE2Y2s0SHNsQW1DY2VPS2dkNFFqVW1zdXVjN2VMQzE2QmlDQURKMTlTQzBqLVFsTFlUWjdPS2ZUT3pEVjh5cF8yMndRY1FCMEtEZlNqcEdpNDlMNGJmY3VMRUpLV0ZhREhpOHZuQ3pNRHlzZHdWcXpoQU5odHNxX1duYzhoeGc5YzAxTkxHUksxdkpN",
-     "added": "2027-01-02T06:17+09:00"
     }
    ]
   },
@@ -10208,13 +10208,6 @@
      "added": "2027-01-02T09:13+09:00"
     },
     {
-     "title": "AI가 세포 관리, 로봇이 시료 운송 … 삼성바이오, 생산능력 28배 끌어올려 [초기술강국 α 알파코리아]",
-     "source": "매일경제",
-     "time": "2027-01-02T08:17+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCcXd6REFKM0p6RzRNTUktVHl0bWdJRTBpdzFiMGdEU1YyZWM3cXhadzBGRzlqV0V4QUtUNFdQQ1RYR09NNkEwbWFpWXFHeDBXbHNjY3NB",
-     "added": "2027-01-02T03:17+09:00"
-    },
-    {
      "title": "250대 기업 ESG 평가…삼성전자·KT&G '최고 등급'",
      "source": "한스경제",
      "time": "2027-01-02T08:17+09:00",
@@ -10411,6 +10404,13 @@
      "added": "2027-01-02T03:17+09:00"
     },
     {
+     "title": "'구자욱, 너 정말...' 삼성, 3번 타자 퍼즐에 '백기투항?'",
+     "source": "m.maniareport.com",
+     "time": "2027-01-02T01:38+09:00",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NQXRWWmduazAySkg3SGF4UEVFUnFEbnZpOFlRNmpHZUhvM2JIUGlvRzB5blZBamF0dlJkcG91WTM1NDl1ZzBqU1NvaW0tV3hMLUxGT2g2UjRrbWZsT1VLUzVMX2FmOGlZMlphdnR0S0M3Vk1vajh5Q1o3UQ",
+     "added": "2027-01-02T09:17+09:00"
+    },
+    {
      "title": "삼성 계열사 첫 여성 전문경영인 CEO…김경아 사장 '올해의 여성 기업인'",
      "source": "바이오북미디어",
      "time": "2027-01-02T01:00+09:00",
@@ -10429,6 +10429,13 @@
      "source": "데일리25",
      "time": "2027-01-02T00:37+09:00",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVTVnd1VSSDBuVFRxTjdhVzlFN0Y4Um1JblE1Wmw3VkhtV3loUUtzZFFQMk4zX0s4djNRbmVmdVNvdHVoQks1RXdhY01DR3ZEUndZcG02WWV4VkNncVNxdWdIZU52Ti1lUkw4dGZn",
+     "added": "2027-01-02T03:17+09:00"
+    },
+    {
+     "title": "AI가 세포 관리, 로봇이 시료 운송 … 삼성바이오, 생산능력 28배 끌어올려 [초기술강국 α 알파코리아]",
+     "source": "매일경제",
+     "time": "2027-01-02T00:28+09:00",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCcXd6REFKM0p6RzRNTUktVHl0bWdJRTBpdzFiMGdEU1YyZWM3cXhadzBGRzlqV0V4QUtUNFdQQ1RYR09NNkEwbWFpWXFHeDBXbHNjY3NB",
      "added": "2027-01-02T03:17+09:00"
     },
     {
@@ -10990,13 +10997,6 @@
      "time": "2027-01-01T11:39+09:00",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzdHZWU1hvWno5OGJBTDBkZkZ1SGVXR1g1Vm9kUnRQTEZoQ21fSzJPYmZMRmUybHB5bUo1YXVUSTRPYTlwRUpteWRBUF9wdnZOcG9aUVVHR1diS0VYY2s1MFNjZ1dKUUQtWGxv0gFvQVVfeXFMT0NfLW53SDdzZFNoQ05YWkVkYzJfMjZCbC1wWk9nbWFxM2dUZGlkcm1ycHJjc1VmN05aTHVOQkJQRnd0OWdMN1JfTzdNcmZIcHQyZkpwWUo0WUNYR2ZRbVYyU0o0RVh1eWd4bWZPTHlV",
      "added": "2027-01-01T12:17+09:00"
-    },
-    {
-     "title": "헝가리, 환경법 위반 시 6개월 허가 제한…삼성SDI 등 증설 절차 압박",
-     "source": "글로벌이코노믹",
-     "time": "2027-01-01T11:24+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0JUQUV0endqV3dUVXRTYlhVb2kzbHJtSTNCeXRJZUp1bWJyZWNPLVBfWTN3bEZhU0xZTHQtWk0wdk9qVXYxazhmNEpnWlZpVHZYYUhDV1NOQlp4NFVlWHpHSHo4Szd5eGhwVnVueUg3THd5MmQ1N09INUJPb0IwYzV3",
-     "added": "2027-01-01T12:17+09:00"
     }
    ]
   },
@@ -11004,6 +11004,13 @@
    "key": "nvidia",
    "name": "🟩 엔비디아",
    "items": [
+    {
+     "title": "맞춤형 AI 반도체, 올해 GPU 출하량 첫 추월 전망…엔비디아 독주 흔들리나",
+     "source": "이데일리",
+     "time": "2027-01-02T09:13+09:00",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFZwbzRwUEdiME1kRl90alQ0RjVkU2U0R05HdWc0TnBnSDQwQnJ1WktTNUd3aDNaZzl6SHdfQlZuY1c4MnFOX0JobVVOYURCRWhUc0F6RkFiNU9Ib3ZQaW1kTnprQ0xfUzJEOXBDb000UUFVMXl6ODdyYkpZMVhpTw",
+     "added": "2027-01-02T09:17+09:00"
+    },
     {
      "title": "‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거워진다 [CES 2027]",
      "source": "헤럴드경제",
@@ -11045,6 +11052,13 @@
      "time": "2027-01-02T07:43+09:00",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTYi1DQ3Z5OW85cVVxZnd4UW8ycnc5Vm5hdGFPUV9lX1lfb2JQNGo3bFlSM1hiTEx1TXdtaVpQaDljczdNbkl4WUNPRktVTUdHLVBxVGkwb1U5WWJuVmVycm9DZkJFUVNr0gFuQVVfeXFMTUF5Mk9rSDJzVHBtbm91WTUtMHNNZzdrTjVhRTdDcFhUeldYbkVNN0tLTjB4NndpV19LWG44TmZjdThBejV6d0t2WndxSkRYcng1SjRiTTRFZW5VU0RrTWlDQ2hYeWZvaDZvenQwdXc",
      "added": "2027-01-02T09:13+09:00"
+    },
+    {
+     "title": "네이버·엔비디아가 주목한 ‘촉각장갑’···오픈그래프랩스, 설립 1년 차에 투자 잇따라",
+     "source": "시사저널e",
+     "time": "2027-01-02T07:00+09:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tdVprZExVb0sxa0FIM2ZLeVNaYXg5cHV3enVwcERjbFNKVXI5eENBTEhCZG4tdkdYNDRVSC1jVWhRdzUtYXJoemdRVGUzOWNwVGtkV3Z5V3l2aDZzbGE3WmFXZHZIWHdtWlp5OXZyR3JCd9IBdkFVX3lxTE5oTWh4NXRGU1ZGYVdxTnJjcTEtXzUyU3NZWGRmTHBFZEYycC1XaEhKUFJRZWtuS3NvZmVEYkUtTlNNSXh6MWdWZ1hrNXBTYkRHYUlmZmh3QlF1T3kxQ0hhY19pUndTX2VrNW1EaXBVekpLZVIxVmc",
+     "added": "2027-01-02T09:17+09:00"
     },
     {
      "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니",
@@ -11829,20 +11843,6 @@
      "time": "2026-12-31T13:00+09:00",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGbUVBbko1VW1zZWpwRXFqWUZzeGZpUzRDZW5zaFJKTkpQM1pvaWJXNm1aU01LeEl5czVMbUpoZGQtMG5rbHVObHZuUQ",
      "added": "2026-12-31T15:17+09:00"
-    },
-    {
-     "title": "3000달러짜리 지포스 RTX 6090이라도 드라이버 문제를 해결하지 않으면 NVIDIA를 구할 수 없을 겁니다.",
-     "source": "GameGPU",
-     "time": "2026-12-31T12:57+09:00",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOREpoUnFiZDU4alZpX0dmUG0zMFVYdUV1TmlObGY4VmRtRDVRdlpvdFVRaXhIT2ZBLW1Ia3hpdlVxYU9tZ0hTSW5CMjJiNVN1Q29XSWFKbFdQenFGUlNHR3NCcW5uOVNnWDFRZXctcXhHTGl2NjRaZmEzU2RaZHFPQmFWdnZCVjJ2c3RmV1RjOWwtVkNZZUZKdUZGcl9tbFJMTXZPZW9tZ2NteFVuTTNsekZfelh1Y0lXZEgwdzNxaUVkTi1YTzVTNDVubXVQWW41X1E",
-     "added": "2026-12-31T15:17+09:00"
-    },
-    {
-     "title": "엔비디아 독주 흔들리나…구글, 내년 AI 칩 생산량 추격",
-     "source": "디지털비즈온",
-     "time": "2026-12-31T12:45+09:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5URlNGZ1lVOG5lT29RSXE5S2t3bVgydUVMYm5ValJ5OHpoNWRrZEwyZ3ZpeUY4WXcwQW9KNHpmTFp6YURWWFZGRGMta0JFbTBqclJuSkFjbXNBNlNZMjlzN0tHaEZZRnNoYm5FZGZJY3nSAXRBVV95cUxOSHYwUG1tWk05QlBreFJ2a2U3WEh1bGJQckRzSWlUcm5RZzZBa3JibnFmMHgxcFBXb3dQUWJzRVp5Zy1ocE9VM3NCR3l0RTFtdWY2Q2xSY3YzZklmRWZoNkhlS1BIZjJ0TkI3VGFMTXc1Rkh5Rg",
-     "added": "2027-01-01T00:17+09:00"
     }
    ]
   },
@@ -11889,7 +11889,7 @@
      "title": "아이폰 듀오 ‘감가 폭탄’ 어쩌나…70만원 떨어져도 거래가 안 된다 [엣지 케이스]",
      "source": "헤럴드경제",
      "time": "2027-01-02T07:45+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XOGF2VGt3OVhuc0wtQWpZekF0bzEzb3lLUDVsVmpYdjI2YmpwMzJpVjBzVXlKRGw1VEk5Yi04ZWFJWU81VTkxQVJsWmZobEphb2xJT1l5MA",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiS1c3V3dYbl9PVlRsLVNPV3lISGJjdERCWldTSVBvWS1FSWFZUEVQemxYYWxIZDR4a2hHSHZrQkpmOVZtWjBIbTJ1UVl6dXV0ckJJclNn",
      "added": "2027-01-02T09:13+09:00"
     },
     {
@@ -12071,7 +12071,7 @@
      "title": "아이폰마저 해킹 위험…바로 업데이트하세요",
      "source": "매일경제",
      "time": "2027-01-01T16:40+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JaGhmcHdBWFphci1iLXlEaVd1Qm9DU0tOZ1VMUmhvRUJnX2QwaXJEbk5XSTE3cnFrRC14UnB4WHlyMFU5dFFrWWRscXM3QQ",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15OTU1R3BPUnU5R2VPemRCX3EwTDd0SXdFWE5qOFE1cU5SN1hUZDBrNDVEUWNGRWxSWFJjWHBmUHRPMFh2Nnc",
      "added": "2027-01-01T18:17+09:00"
     },
     {
@@ -12782,9 +12782,9 @@
     },
     {
      "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
-     "source": "연합뉴스",
+     "source": "매일경제 마켓",
      "time": "2027-01-02T07:05+09:00",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92WE5kemNDZDR5LXJvM1Q3eTVzQXBmeVd4ekJBWWdJQklRcmhVU0pjTGdBVTlsQkRCTlY3ZzFkZEoyRF9IQlJBNk0zUWZSR2s1RkxZU1ltZU44V3BON015MNIBYEFVX3lxTE92WE5kemNDZDR5LXJvM1Q3eTVzQXBmeVd4ekJBWWdJQklRcmhVU0pjTGdBVTlsQkRCTlY3ZzFkZEoyRF9IQlJBNk0zUWZSR2s1RkxZU1ltZU44V3BON015MA",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5INWs3NGxic3BETEtrOGRYOEk2LWQ1U3V6ZFgweGc5ajBaaGhuaHVfZGVHdi0td2Via0VOTWtlUW5iWE9zQzRPaGJvS2lrOXVLUGc",
      "added": "2027-01-02T09:13+09:00"
     },
     {
